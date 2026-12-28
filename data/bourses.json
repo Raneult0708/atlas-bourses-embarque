@@ -1066,7 +1066,8 @@
    "source_dates": "https://miai-cluster.univ-grenoble-alpes.fr/",
    "prioritaire": false,
    "origine": "selection",
-   "lien_ok": true
+   "lien_ok": true,
+   "signal": null
   },
   {
    "id": "bourses-aniti-m1-m2",

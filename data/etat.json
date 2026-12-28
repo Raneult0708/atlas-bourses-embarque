@@ -1,7 +1,7 @@
 {
  "pages": {
   "eu4m-genie-mecatronique": {
-   "echecs": 1,
+   "echecs": 2,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "ssi-integration-de-puces-et-systemes-intelligents": {
@@ -53,7 +53,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "emimep-electronique-micro-ondes-et-photonique": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "ipsrs-photonique-pour-la-securite": {
@@ -77,11 +77,11 @@
    "hash": "dc1e8f1246d251ae7f9531a0f2044d515054bf8c"
   },
   "ipcvai-traitement-dimage-et-vision": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "meta-4-0-industrie-4-0": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "quanteem-technologies-quantiques": {
@@ -113,8 +113,8 @@
    "hash": "1b3f55bdeb0db9cbb931a8d51a4c9896fd3807df"
   },
   "bourse-miai-m1-m2": {
-   "echecs": 2,
-   "hash": ""
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourses-aniti-m1-m2": {
    "echecs": 0,
@@ -201,7 +201,7 @@
    "hash": "9bb616abaab397a42ae923f862a1e733f450d759"
   },
   "stipendium-hungaricum": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "bourses-master-mind-flandre": {
@@ -209,7 +209,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourses-ares-belgique-francophone": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "turkiye-burslar": {
@@ -221,7 +221,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourse-nationale-slovaque-nsp": {
-   "echecs": 1,
+   "echecs": 2,
    "hash": "4d2b99c1972b59a9ec8a54296a835b53105bb8cb"
   },
   "bourses-de-luniversite-de-tartu": {
@@ -237,7 +237,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "chevening": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "cmu-africa-ms-ece": {
@@ -249,7 +249,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "mastercard-foundation-scholars-a-uct": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "reseau-mastercard-foundation-scholars": {
@@ -269,7 +269,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourse-uemoa": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "bourses-de-cooperation-marocaine-amci": {
@@ -282,7 +282,7 @@
   },
   "kaust-fellowship": {
    "echecs": 0,
-   "hash": "48d954e3d57a99d076e60d5ace88814592b2db48"
+   "hash": "a1dae83898c93f1942ed53dfbdeea0f9153782ed"
   },
   "bourse-chinoise-contingent-du-benin": {
    "echecs": 0,
@@ -309,7 +309,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "kaist-bourse-internationale": {
-   "echecs": 1,
+   "echecs": 0,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "kau-bourse-king-abdulaziz": {
@@ -325,7 +325,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "mbzuai-master-en-robotique": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": ""
   },
   "bourses-taiwanicdf": {
