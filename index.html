@@ -112,13 +112,23 @@ const S={q:'',pri:false,fav:false,mois:new Set()};for(const k in F)S[k]=new Set(
 let D=[],fav=new Set();try{fav=new Set(JSON.parse(localStorage.getItem('atlas-seiot'))||[])}catch(e){}
 const now=new Date();now.setHours(0,0,0,0);
 const day=s=>new Date(s+'T00:00');
+const NOMS=['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
+// Date estimée : où en est-on dans la fenêtre « ≈ mi-décembre » ou « ≈ janvier à mars » ?
+function estime(b,d){
+ if(!b.mois)return null;
+ const t=norm(b.cloture).split('(')[0],ec=m=>(m-d.getMonth()+12)%12,n=NOMS.join('|');
+ const p=t.match(new RegExp('('+n+')(?: a |-)(?:debut |mi-|fin )?('+n+')')),fin=p?NOMS.indexOf(p[2]):b.mois-1;
+ let dm=ec(b.mois-1);if(p&&ec(fin)<dm)dm=0;
+ const x=t.match(new RegExp('(\\d{1,2})(?:er)? (?:'+n+')')),jour=x?+x[1]:/debut/.test(t)?10:/mi-/.test(t)?16:31;
+ return{dm,passe:!p&&dm===0&&d.getDate()>jour}}
 function prep(b){
  b.niv=[...new Set(b.niveaux.map(n=>n.startsWith('L3')?'Dès la L3':n))];
  b.j=b.date?Math.round((day(b.date)-now)/864e5):null;
- const dm=b.mois?(b.mois-1-now.getMonth()+12)%12:null;
+ const est=estime(b,now),dm=est&&est.dm;
  if(b.j!==null&&b.j>=0){b.e=b.j<=30?0:b.j<=92?1:2;b.r=b.j;b.txt=b.j===0?'aujourd’hui':b.j===1?'demain':'dans '+b.j+' jours'}
  else if(b.j!==null){b.e=4;b.r=2000-b.j;b.txt='passée'}
- else if(dm!==null){b.e=dm<=2?1:2;b.r=dm*30.4+20;b.txt=dm?'≈ dans '+dm+' mois':'≈ ce mois-ci'}
+ else if(est&&est.passe){b.e=4;b.r=2000;b.txt='sans doute passée'}
+ else if(est){b.e=dm<=2?1:2;b.r=dm*30.4+20;b.txt=dm?'≈ dans '+dm+' mois':'≈ ce mois-ci'}
  else{b.e=3;b.r=1500;b.txt=''}
  b.etat=ETATS[b.e];b.s=norm([b.nom,b.pays,b.etab,b.type,b.region,b.note,...b.programmes,...b.domaines].join(' '));return b}
 function hit(b,sauf){
