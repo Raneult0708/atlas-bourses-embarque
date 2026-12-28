@@ -2277,7 +2277,8 @@
    "source_dates": "https://www.africa.engineering.cmu.edu/education/admissions/guidelines/step-3.html",
    "prioritaire": true,
    "origine": "selection",
-   "lien_ok": true
+   "lien_ok": true,
+   "signal": null
   },
   {
    "id": "mastercard-foundation-scholars-a-cmu-africa",
@@ -2314,7 +2315,8 @@
    "source_dates": "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
    "prioritaire": true,
    "origine": "selection",
-   "lien_ok": true
+   "lien_ok": true,
+   "signal": null
   },
   {
    "id": "mastercard-foundation-scholars-a-uct",
