@@ -1,0 +1,555 @@
+{
+ "pages": {
+  "eu4m-genie-mecatronique": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "ssi-integration-de-puces-et-systemes-intelligents": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "eminent-nanosystemes-embarques-intelligents": {
+   "echecs": 0,
+   "hash": "623ccfe9b8a184a85740b93f2cce81236affc863"
+  },
+  "cyberus-cybersecurite-dont-iot": {
+   "echecs": 0,
+   "hash": "09e5e732d747df83e5a29b586faceb53be5e933d"
+  },
+  "codas-telecommunications-et-science-des-donnees": {
+   "echecs": 0,
+   "hash": "d891feadd9e9c067955665cb2bbebf57c1cb02c7"
+  },
+  "e-pico-propulsion-et-commande-des-vehicules-electriques": {
+   "echecs": 0,
+   "hash": "9b9a337f6cfd36335de9b71c058991de407cf1a8"
+  },
+  "steps-transport-electrique-et-reseaux-denergie": {
+   "echecs": 0,
+   "hash": "419516a5d0b71cba834ba5cf554b6cc57f1d5526"
+  },
+  "radmep-microelectronique-et-photonique-en-milieu-radiatif": {
+   "echecs": 0,
+   "hash": "3a7a5968e310b380f76c90bc0830ba1fee4269b9"
+  },
+  "dcmaps-reseaux-hvdc-et-convertisseurs-de-puissance": {
+   "echecs": 0,
+   "hash": "ff916e26df665d5f666b8de9edcfce810fb959dc"
+  },
+  "ediss-systemes-logiciels-intelligents": {
+   "echecs": 0,
+   "hash": "c78280cdf6808a150525d6244d6a394f9cecc6e1"
+  },
+  "densys-2-0-systemes-energetiques-decentralises": {
+   "echecs": 0,
+   "hash": "4443d787d04970235252f9138474c197c3c71412"
+  },
+  "emai-intelligence-artificielle": {
+   "echecs": 0,
+   "hash": "b1a2895c133cce19122e69a30caf6d9ace1331d3"
+  },
+  "smaccs-villes-intelligentes": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "emimep-electronique-micro-ondes-et-photonique": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "ipsrs-photonique-pour-la-securite": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "cybersure-cybersecurite-et-assurance": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "cybermacs-cybersecurite-appliquee": {
+   "echecs": 0,
+   "hash": "c9b97f1478b6720bcbefd0293abd47ea6da413d8"
+  },
+  "eu-core-commande-des-energies-renouvelables": {
+   "echecs": 0,
+   "hash": "26ade6f5acc7da3401fa7692dcc7b67ec6020980"
+  },
+  "dream-systemes-electriques-renouvelables": {
+   "echecs": 0,
+   "hash": "dc1e8f1246d251ae7f9531a0f2044d515054bf8c"
+  },
+  "ipcvai-traitement-dimage-et-vision": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "meta-4-0-industrie-4-0": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "quanteem-technologies-quantiques": {
+   "echecs": 0,
+   "hash": "a2ce06252dee22fdeacd49379f435d58bf5caefc"
+  },
+  "mir-robotique-marine": {
+   "echecs": 0,
+   "hash": "ed890bb81d63c012bc237d7d4b94ef7bbd4ab0db"
+  },
+  "ifros-robotique-de-terrain": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "jemaro-robotique-avancee-europe-japon": {
+   "echecs": 0,
+   "hash": "bc4122a9e6737c912d181ca5d51f3a8556215b69"
+  },
+  "catalogue-erasmus-mundus": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "france-excellence-eiffel-master": {
+   "echecs": 0,
+   "hash": "5f2c5676c5e6041fa28a38abe550280ae43b85d1"
+  },
+  "bourse-idex-paris-saclay-master": {
+   "echecs": 0,
+   "hash": "1b3f55bdeb0db9cbb931a8d51a4c9896fd3807df"
+  },
+  "bourse-miai-m1-m2": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "bourses-aniti-m1-m2": {
+   "echecs": 0,
+   "hash": "8b033f656b2bd66ea3db6be451f68e9bcc274097"
+  },
+  "bourse-dexcellence-master-universite-de-toulon": {
+   "echecs": 0,
+   "hash": "e40ceca1e8cd4f97e38fc127050f71287c8232a2"
+  },
+  "smarts-up-bourses-de-mobilite-entrante": {
+   "echecs": 0,
+   "hash": "fd731e3aad38ac6b951fa0b9e95daad5ebf7600e"
+  },
+  "bourses-du-gouvernement-francais-au-benin": {
+   "echecs": 0,
+   "hash": "b46391870a96d62ef4ee119fb3de557789f95c48"
+  },
+  "master-cybersecurite-des-systemes-embarques-ubs": {
+   "echecs": 0,
+   "hash": "e25f582e633a4a48604614464a53e213069cac7e"
+  },
+  "eth-zurich-bourse-esop": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "epfl-excellence-fellowships": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "university-of-twente-scholarship-uts": {
+   "echecs": 0,
+   "hash": "a9ac04b4ea04bd97bca32eb579828683317ee71f"
+  },
+  "nl-scholarship": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourses-dexcellence-tu-delft": {
+   "echecs": 0,
+   "hash": "f61d06fb6437ba97aa4a03e5429f126df5c3048b"
+  },
+  "bourse-kth": {
+   "echecs": 0,
+   "hash": "8d6cc0eec3fd81e9c60d041659a6618061ade033"
+  },
+  "bourses-chalmers": {
+   "echecs": 0,
+   "hash": "d4993f4b0c5f382b9b4bb7cee67f5f3b62a4df4f"
+  },
+  "halmstad-embedded-and-intelligent-systems": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourse-si-swedish-institute": {
+   "echecs": 0,
+   "hash": "b66ae86ddd4fed4f7d670b451ce92d75dc2322e5"
+  },
+  "bourse-globale-de-luniversite-de-lund": {
+   "echecs": 0,
+   "hash": "bd1fb0ae15e90ab089673f2d31b7072418f4c5e4"
+  },
+  "politecnico-di-milano-bourses-au-merite": {
+   "echecs": 0,
+   "hash": "7eeaafcc62b6841c079a4552d45e9c9e1562a349"
+  },
+  "politecnico-di-torino-bourses-internationales": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "universite-de-padoue-bourse-dexcellence": {
+   "echecs": 0,
+   "hash": "48e976a0fcc0b958959a9ba3a5990813062b8e46"
+  },
+  "bourses-du-gouvernement-italien-maeci": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourses-daad-epos-et-etudes": {
+   "echecs": 0,
+   "hash": "2f2a8086210b752ee5af8a72f5a839b68bcff148"
+  },
+  "fondation-heinrich-boll": {
+   "echecs": 0,
+   "hash": "9bb616abaab397a42ae923f862a1e733f450d759"
+  },
+  "stipendium-hungaricum": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "bourses-master-mind-flandre": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourses-ares-belgique-francophone": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "turkiye-burslar": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourses-du-gouvernement-roumain": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourse-nationale-slovaque-nsp": {
+   "echecs": 0,
+   "hash": "4d2b99c1972b59a9ec8a54296a835b53105bb8cb"
+  },
+  "bourses-de-luniversite-de-tartu": {
+   "echecs": 0,
+   "hash": "cd0393196f354bd103af2dca75be5eb9b24d511d"
+  },
+  "bourses-aalto": {
+   "echecs": 0,
+   "hash": "cb020b1de23ce2cef8ea881746f72b1b73c35dd4"
+  },
+  "turku-systemes-intelligents-et-robotique": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "chevening": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "cmu-africa-ms-ece": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "mastercard-foundation-scholars-a-cmu-africa": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "mastercard-foundation-scholars-a-uct": {
+   "echecs": 0,
+   "hash": "8b92d2ceb8a7d2d9b440eb433d8a45cd37d31610"
+  },
+  "reseau-mastercard-foundation-scholars": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "mandela-rhodes": {
+   "echecs": 0,
+   "hash": "8f2a4eb5ffce396ffb6314f58bf56232fc6abb0b"
+  },
+  "universite-panafricaine-pausti": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "mobilite-academique-intra-africaine": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "bourse-uemoa": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "bourses-de-cooperation-marocaine-amci": {
+   "echecs": 0,
+   "hash": "6b278f2353e468b5c91dfab2967349c651b9bb14"
+  },
+  "bourses-et-aides-universitaires-du-benin-dbau": {
+   "echecs": 0,
+   "hash": "608dbe917f6cae37ae4905954bd7600f82abc339"
+  },
+  "kaust-fellowship": {
+   "echecs": 0,
+   "hash": "48d954e3d57a99d076e60d5ace88814592b2db48"
+  },
+  "bourse-chinoise-contingent-du-benin": {
+   "echecs": 0,
+   "hash": "78907c73bc0c993b8b3470a40fe3c21a49f4150b"
+  },
+  "bourse-chinoise-pour-les-pays-de-loci": {
+   "echecs": 0,
+   "hash": "da4dd9ff4b06415abb282d5a65cf0fe2860628b4"
+  },
+  "cas-anso-bourse-pour-jeunes-talents": {
+   "echecs": 0,
+   "hash": "e4862895bf5c00404812bfc119c1f0ef36fce2ac"
+  },
+  "banque-islamique-de-developpement-bid": {
+   "echecs": 0,
+   "hash": "419516a5d0b71cba834ba5cf554b6cc57f1d5526"
+  },
+  "mext-bourse-du-gouvernement-japonais": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "global-korea-scholarship-gks-master": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "kaist-bourse-internationale": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "kau-bourse-king-abdulaziz": {
+   "echecs": 0,
+   "hash": "85729d5192dbcd14dbb7a60a0bb2eb4b7bfb6432"
+  },
+  "kfupm-etudes-superieures": {
+   "echecs": 0,
+   "hash": "92bb0bc3916d5ce64858a15e18e2e83d0100d72f"
+  },
+  "khalifa-university": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "mbzuai-master-en-robotique": {
+   "echecs": 1,
+   "hash": ""
+  },
+  "bourses-taiwanicdf": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "rhodes-afrique-de-louest": {
+   "echecs": 0,
+   "hash": "ee81158405c282ac1ffb8b3ec3741c493b791fab"
+  },
+  "banque-mondiale-jj-wbgsp": {
+   "echecs": 0,
+   "hash": "7428e6b75d4585a7f2b8b30b66bcb590563d5d56"
+  },
+  "google-summer-of-code": {
+   "echecs": 0,
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "outreachy": {
+   "echecs": 0,
+   "hash": "d2bc52ba2d326e799d28546b899d86ea3331560d"
+  }
+ },
+ "erasmus": {
+  "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships": "2026-12-28",
+  "https://www.emsex.eu/": "2026-12-28",
+  "https://www.dcmaps.eu/": "2026-12-28",
+  "https://www.global-coop.eu/": "2026-12-28",
+  "http://www.reanima.eu/": "2026-12-28",
+  "https://www.tpti.eu/en/": "2026-12-28",
+  "http://www.euroculturemaster.eu/": "2026-12-28",
+  "https://maiamaster.org/": "2026-12-28",
+  "https://master-waves.eu/": "2026-12-28",
+  "http://www.cyber-t.eu/": "2026-12-28",
+  "https://www.eusmat.net/international-studies/master/amase/": "2026-12-28",
+  "http://www.murcs.eu/": "2026-12-28",
+  "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s": "2026-12-28",
+  "https://www.quanteem.eu/": "2026-12-28",
+  "https://www.eu-conexus.eu/en/marine-biotechnology/": "2026-12-28",
+  "https://microscom.eu/": "2026-12-28",
+  "https://put.poznan.pl/en": "2026-12-28",
+  "https://www.msc-waves.eu/": "2026-12-28",
+  "https://emildai.eu": "2026-12-28",
+  "https://ssi-master.eu/": "2026-12-28",
+  "https://www.up.pt/minder/web/": "2026-12-28",
+  "https://www.emmir.org/": "2026-12-28",
+  "https://www.relic-ma.eu": "2026-12-28",
+  "https://mastergeotech.info/": "2026-12-28",
+  "https://www.bioverte.us.edu.pl": "2026-12-28",
+  "https://www.master-egei.eu/": "2026-12-28",
+  "https://www.infectious-diseases-one-health.eu/": "2026-12-28",
+  "https://www.fipdes.eu/": "2026-12-28",
+  "https://www.master-strains.eu/": "2026-12-28",
+  "https://master-cne.eu/": "2026-12-28",
+  "https://www.haaga-helia.fi/en/master-k/joint-degree-programme-ai-business-transformation-master-business-administration": "2026-12-28",
+  "https://merconsortium.eu/": "2026-12-28",
+  "https://www.multidiverse.eu/": "2026-12-28",
+  "https://lawgid.ius.bg.ac.rs/": "2026-12-28",
+  "https://www.master-wocc.eu/": "2026-12-28",
+  "https://clide.umk.pl/": "2026-12-28",
+  "https://www.emjmdstepsrock.eu/": "2026-12-28",
+  "https://epsmaster.eu/": "2026-12-28",
+  "https://issf-master.eu/": "2026-12-28",
+  "http://resco-master.eu/": "2026-12-28",
+  "https://www.maisi-project.eu/": "2026-12-28",
+  "https://mundusjournalism.com": "2026-12-28",
+  "https://msc-terra.org/": "2026-12-28",
+  "https://tfmasa.com/": "2026-12-28",
+  "https://www.master-ediss.eu": "2026-12-28",
+  "https://master-radmep.org/": "2026-12-28",
+  "https://www.master-biopham.eu/": "2026-12-28",
+  "https://www.cybersure-master.eu": "2026-12-28",
+  "https://deai.ulb.be/": "2026-12-28",
+  "https://master-remplus2.eu/": "2026-12-28",
+  "https://www.master-sucat.eu/": "2026-12-28",
+  "https://master-international-law-erasmusmundus.eu/": "2026-12-28",
+  "https://www.master-mitra.eu/en/": "2026-12-28",
+  "https://eesic.eu/": "2026-12-28",
+  "https://master-janus-security-defense.eu/": "2026-12-28",
+  "https://www.master-lascala.eu/": "2026-12-28",
+  "https://www.nohanet.org/masters": "2026-12-28",
+  "https://telme.hypotheses.org/": "2026-12-28",
+  "https://multicom-em.eu/": "2026-12-28",
+  "https://www.theatre-spaces.eu/": "2026-12-28",
+  "https://www.emm-nucphys.eu/": "2026-12-28",
+  "https://www.bioceb.eu/": "2026-12-28",
+  "https://docnomadsplus.eu": "2026-12-28",
+  "https://www.neurasmus.u-bordeaux.fr/": "2026-12-28",
+  "https://www.gem-msc.eu/": "2026-12-28",
+  "https://www.intermaths.eu/erasmus-mundus": "2026-12-28",
+  "https://www.securityintelligence-erasmusmundus.eu/": "2026-12-28",
+  "https://choreomundus.org/": "2026-12-28",
+  "https://www.emcl.eu/": "2026-12-28",
+  "http://www.europeanforestry.eu": "2026-12-28",
+  "https://www.analyticalchemistry.eu/": "2026-12-28",
+  "https://www.emabg.eu/": "2026-12-28",
+  "https://resound-ma.eu/": "2026-12-28",
+  "https://www.ectplus.eu/": "2026-12-28",
+  "https://quaternaryprehistory.eu/": "2026-12-28",
+  "https://www.europubhealth.org/": "2026-12-28",
+  "https://emlds.fcsh.unl.pt/": "2026-12-28",
+  "https://www.edumig.org/": "2026-12-28",
+  "https://master-misei.com": "2026-12-28",
+  "https://www.eu4m.eu": "2026-12-28",
+  "https://master-digicrea.univ-st-etienne.fr/": "2026-12-28",
+  "https://mathsdisc.eu/": "2026-12-28",
+  "https://life.univ-cotedazur.fr/international/imagein": "2026-12-28",
+  "https://masterlive-vaccinology.eu/": "2026-12-28",
+  "https://site.unibo.it/grenfin-emjm": "2026-12-28",
+  "https://globallocal-erasmusmundus.eu/": "2026-12-28",
+  "https://4euplus.eu/4EU-981.html": "2026-12-28",
+  "https://www.hygieiamaster.eu/": "2026-12-28",
+  "https://imlex.org/": "2026-12-28",
+  "https://www.epog.eu/": "2026-12-28",
+  "https://www.master-photonics4security.eu/": "2026-12-28",
+  "https://humanresponse.eu/": "2026-12-28",
+  "https://mipdal.eu/": "2026-12-28",
+  "https://www.response-able-futures.eu/": "2026-12-28",
+  "https://master-eu-core.ec-nantes.fr": "2026-12-28",
+  "https://sustagri-em.eu/": "2026-12-28",
+  "https://master-serp.com/": "2026-12-28",
+  "https://www.emtccm.org": "2026-12-28",
+  "https://spot-psychology.eu/": "2026-12-28",
+  "http://www.marihe.eu/": "2026-12-28",
+  "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed": "2026-12-28",
+  "https://master-epico.ec-nantes.fr/": "2026-12-28",
+  "https://www.internationalmastercriminology.eu/": "2026-12-28",
+  "https://densys.univ-lorraine.fr/": "2026-12-28",
+  "https://www.innovativemedicine.eu/home": "2026-12-28",
+  "https://www.ms2master.com": "2026-12-28",
+  "https://globe-master.eu/": "2026-12-28",
+  "https://www.em-georesources.eu/": "2026-12-28",
+  "https://www.filmmemory.eu/": "2026-12-28",
+  "https://www.smaccs.eu/": "2026-12-28",
+  "https://www.erasmus-mundus.emimep.eu/": "2026-12-28",
+  "https://www.multiphase-master.eu/": "2026-12-28",
+  "https://www.imt-atlantique.fr/en/study/masters/emjmd/sarena": "2026-12-28",
+  "http://www.globed.eu/": "2026-12-28",
+  "https://www.unite-codas-master.eu/": "2026-12-28",
+  "https://www.mundusmapp.org/": "2026-12-28",
+  "https://www.planthealth.upv.es/web/": "2026-12-28",
+  "https://space-med.eu": "2026-12-28",
+  "https://www.emjm-imaging.eu/": "2026-12-28",
+  "https://msc-norisk.org/": "2026-12-28",
+  "https://i-mesc.eu/": "2026-12-28",
+  "https://globalstudies-masters.eu/": "2026-12-28",
+  "http://www.emotion-master.eu/": "2026-12-28",
+  "http://ipcv.eu/": "2026-12-28",
+  "https://www.emlex.eu.usc.gal/": "2026-12-28",
+  "https://www.groundwatermaster.eu/": "2026-12-28",
+  "https://www.clmce-erasmusmundus.eu/": "2026-12-28",
+  "https://www.unic.eu/en/repic#all": "2026-12-28",
+  "https://www.replaymasters.eu/": "2026-12-28",
+  "https://www.greenanomaster.eu/": "2026-12-28",
+  "https://masterpublichealthdisasters.eu/": "2026-12-28",
+  "http://www.EMship.eu": "2026-12-28",
+  "http://www.europhotonics.org/wordpress/": "2026-12-28",
+  "https://aissprogram.eu/": "2026-12-28",
+  "https://em-sufonama.eu": "2026-12-28",
+  "https://imsoglo.eu/": "2026-12-28",
+  "https://www.floodriskmaster.org/": "2026-12-28",
+  "https://www.emsse.eu": "2026-12-28",
+  "http://eminent-master.eu/": "2026-12-28",
+  "https://master-cde.eu/": "2026-12-28",
+  "http://www.wintour-master.eu/en/": "2026-12-28",
+  "https://www.master-meta4-0.eu": "2026-12-28",
+  "https://morphophen.eu/": "2026-12-28",
+  "http://www.emmbiome.eu/": "2026-12-28",
+  "https://master-emmah.eu": "2026-12-28",
+  "https://www.hysetmaster.polito.it/": "2026-12-28",
+  "https://merged.info/": "2026-12-28",
+  "https://emai-master.eu": "2026-12-28",
+  "https://www.emm-aces.org/": "2026-12-28",
+  "https://imapp.eu/": "2026-12-28",
+  "https://www.mamaself.eu/": "2026-12-28",
+  "https://www.arurcohe.com/": "2026-12-28",
+  "https://mespom.eu/": "2026-12-28",
+  "https://mesd.edu.umontpellier.fr/": "2026-12-28",
+  "https://globalforestry.eu/": "2026-12-28",
+  "http://flourishproject.mt/": "2026-12-28",
+  "https://ccd-stede.eu/": "2026-12-28",
+  "http://www.erasmusmundus-archmat.eu/": "2026-12-28",
+  "http://cybermacs.eu/": "2026-12-28",
+  "http://www.emle.org/": "2026-12-28",
+  "https://www.fame-master.eu/": "2026-12-28",
+  "https://global-minds.eu": "2026-12-28",
+  "https://pioneer-master.eu/": "2026-12-28",
+  "https://imatec-mundus.eu/": "2026-12-28",
+  "https://www.sdsi.ma/": "2026-12-28",
+  "https://www.gla.ac.uk/postgraduate/erasmusmundus/edumah/": "2026-12-28",
+  "https://www.neurodata-master.org/": "2026-12-28",
+  "https://www.red-global.eu/": "2026-12-28",
+  "https://imfse.be/": "2026-12-28",
+  "https://geoplanet-impg.eu": "2026-12-28",
+  "https://www.gla.ac.uk/postgraduate/erasmusmundus/magma/": "2026-12-28",
+  "http://www.master-goals.eu/": "2026-12-28",
+  "https://www.coasthazar.eu": "2026-12-28",
+  "https://www.ntnu.edu/studies/mscomem": "2026-12-28",
+  "https://cartographymaster.eu/": "2026-12-28",
+  "https://www.master-promise.eu/": "2026-12-28",
+  "https://islandsmaster.eu/": "2026-12-28",
+  "https://emjm-sbbe.eu": "2026-12-28",
+  "http://www.agrifoodmaster.eu/": "2026-12-28",
+  "https://masterchemoinfo.u-strasbg.fr/": "2026-12-28",
+  "https://transnationalgermanstudies.eu/en/programme/": "2026-12-28",
+  "http://www.master-quarmen.eu/": "2026-12-28",
+  "http://www.mbuild.eu/": "2026-12-28",
+  "https://www.master-mass.eu/": "2026-12-28",
+  "https://www.amir-em-master.com/": "2026-12-28",
+  "http://sustainabledrugdiscovery.eu": "2026-12-28",
+  "https://cyberus.univ-ubs.fr/en/index.html": "2026-12-28",
+  "https://master-dream.ec-nantes.fr/": "2026-12-28",
+  "https://www.emmie.uliege.be/cms/c_7950389/en/emmie": "2026-12-28",
+  "https://www.imete.eu/": "2026-12-28",
+  "https://msc-frp.org/": "2026-12-28",
+  "http://www.imrd.ugent.be/": "2026-12-28",
+  "https://jemaro.ec-nantes.fr/": "2026-12-28",
+  "https://www.medfor.eu/": "2026-12-28",
+  "https://gemmaerasmusmundus.eu/": "2026-12-28",
+  "http://master-nanomed.eu/": "2026-12-28",
+  "http://master-economics-qem.univ-paris1.fr/": "2026-12-28",
+  "http://www.emm-nano.org/": "2026-12-28",
+  "https://www.tropimundo.eu/": "2026-12-28",
+  "https://www.cle.unibo.it/": "2026-12-28",
+  "https://bimaplus.org/": "2026-12-28"
+ }
+}

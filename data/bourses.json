@@ -1,0 +1,3266 @@
+{
+ "maj": "2026-12-28",
+ "bourses": [
+  {
+   "id": "eu4m-genie-mecatronique",
+   "nom": "EU4M, génie mécatronique",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Karlsruhe (DE), Oviedo (ES), Besançon (FR), Skövde (SE)",
+   "domaines": [
+    "Robotique",
+    "Électronique",
+    "Automatique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "Joint Master in Mechatronic Engineering"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-01-15",
+   "mois": 1,
+   "cloture": "15 janvier 2027 (bourse)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Une partie des cours n’est pas en anglais selon le parcours : un atout pour un francophone (Besançon).",
+   "lien": "https://www.eu4m.eu/",
+   "source_dates": "https://www.eu4m.eu/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "ssi-integration-de-puces-et-systemes-intelligents",
+   "nom": "SSI², intégration de puces et systèmes intelligents",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Université de Norvège du Sud-Est, Aalto (FI), Budapest BME (HU)",
+   "domaines": [
+    "Microélectronique",
+    "Électronique",
+    "Embarqué",
+    "IoT"
+   ],
+   "programmes": [
+    "Joint International Master in Semiconductor Chips Integration and Innovation"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-01-10",
+   "mois": 1,
+   "cloture": "10 janvier 2027 (bourse et hors UE)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Capteurs, microsystèmes et logiciel embarqué : très proche d’une licence SEIoT.",
+   "lien": "https://ssi-master.eu/",
+   "source_dates": "https://ssi-master.eu/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "eminent-nanosystemes-embarques-intelligents",
+   "nom": "EMINENT, nanosystèmes embarqués intelligents",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Siegen (DE) et partenaires européens",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Microélectronique",
+    "Électronique"
+   ],
+   "programmes": [
+    "Embedded Intelligence Nanosystems Engineering, avec une spécialité IoT et robotique en France"
+   ],
+   "ouverture": "",
+   "date": "2027-03-01",
+   "mois": 3,
+   "cloture": "1er mars 2027 (à confirmer)",
+   "confiance": "secondaire",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "B2 élevé : TOEFL iBT 93 ou IELTS 6.5, tests à domicile refusés",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Le master Erasmus Mundus le plus proche de l’embarqué et de l’IoT. La date vient de sites tiers, pas encore de l’université.",
+   "lien": "https://www.uni-siegen.de/en/study/master/embedded-intelligence-nanosystems-engineering-eminent",
+   "source_dates": "https://www.uni-siegen.de/en/study/master/embedded-intelligence-nanosystems-engineering-eminent",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "cyberus-cybersecurite-dont-iot",
+   "nom": "CYBERUS, cybersécurité (dont IoT)",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Bretagne Sud (FR), Tallinn (EE), Luxembourg ou Belgique",
+   "domaines": [
+    "Cybersécurité",
+    "IoT",
+    "Embarqué"
+   ],
+   "programmes": [
+    "Erasmus Mundus Joint Master in Cybersecurity"
+   ],
+   "ouverture": "1er décembre 2026",
+   "date": "2027-03-31",
+   "mois": 3,
+   "cloture": "31 mars 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Coordonné par l’UBS (Lorient), qui propose aussi un master Cybersécurité des systèmes embarqués.",
+   "lien": "https://master-cyberus.eu/",
+   "source_dates": "https://master-cyberus.eu/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "codas-telecommunications-et-science-des-donnees",
+   "nom": "CoDaS, télécommunications et science des données",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Grenoble Alpes (FR) et partenaires Unite!",
+   "domaines": [
+    "Télécoms",
+    "IoT"
+   ],
+   "programmes": [
+    "Communications Engineering and Data Science"
+   ],
+   "ouverture": "1er décembre 2026",
+   "date": "2027-01-05",
+   "mois": 1,
+   "cloture": "5 janvier 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Aucun dossier en retard n’est accepté. Réseaux, sécurité réseau et IoT au programme.",
+   "lien": "https://www.unite-codas-master.eu/",
+   "source_dates": "https://www.unite-codas-master.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "e-pico-propulsion-et-commande-des-vehicules-electriques",
+   "nom": "E-PiCo+, propulsion et commande des véhicules électriques",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Centrale Nantes (FR), L’Aquila (IT), Kiel (DE), Bucarest (RO)",
+   "domaines": [
+    "Automatique",
+    "Électronique",
+    "Énergie"
+   ],
+   "programmes": [
+    "Electric Vehicle Propulsion and Control"
+   ],
+   "ouverture": "1er novembre 2026",
+   "date": "2027-01-31",
+   "mois": 1,
+   "cloture": "31 janvier 2027 (bourse)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://master-epico.ec-nantes.fr/",
+   "source_dates": "https://master-epico.ec-nantes.fr/english-version/admission/deadlines",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "steps-transport-electrique-et-reseaux-denergie",
+   "nom": "STEPS, transport électrique et réseaux d’énergie",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Oviedo (ES), Kiel (DE), Sapienza Rome (IT), Coimbra (PT)",
+   "domaines": [
+    "Électronique",
+    "Énergie",
+    "Automatique"
+   ],
+   "programmes": [
+    "Sustainable Transportation and Electric Power Systems"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-01-08",
+   "mois": 1,
+   "cloture": "8 janvier 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://www.emjmdstepsrock.eu/",
+   "source_dates": "https://www.emjmdstepsrock.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "radmep-microelectronique-et-photonique-en-milieu-radiatif",
+   "nom": "RADMEP+, microélectronique et photonique en milieu radiatif",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Saint-Étienne et Montpellier (FR), KU Leuven et VUB (BE), Jyväskylä (FI)",
+   "domaines": [
+    "Microélectronique",
+    "Électronique"
+   ],
+   "programmes": [
+    "Radiation, Microelectronics and Photonics (parcours Radiation & Microelectronics)"
+   ],
+   "ouverture": "16 octobre 2026",
+   "date": "2027-02-09",
+   "mois": 2,
+   "cloture": "9 février 2027, 12 h UTC",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Une seule candidature vaut aussi demande de bourse. Diplôme non encore obtenu : relevés disponibles acceptés.",
+   "lien": "https://master-radmep.org/",
+   "source_dates": "https://master-radmep.org/how-to-apply/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "dcmaps-reseaux-hvdc-et-convertisseurs-de-puissance",
+   "nom": "DCMAPS, réseaux HVDC et convertisseurs de puissance",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "KU Leuven (BE) et 3 universités techniques européennes",
+   "domaines": [
+    "Énergie",
+    "Électronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "HVDC and Converter-based Power Systems Engineering"
+   ],
+   "ouverture": "11 janvier 2027",
+   "date": "2027-02-08",
+   "mois": 2,
+   "cloture": "8 février 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://www.dcmaps.eu/",
+   "source_dates": "https://www.dcmaps.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "ediss-systemes-logiciels-intelligents",
+   "nom": "EDISS, systèmes logiciels intelligents",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Åbo Akademi (FI) et partenaires",
+   "domaines": [
+    "Embarqué",
+    "IoT"
+   ],
+   "programmes": [
+    "Engineering of Data-intensive Intelligent Software Systems"
+   ],
+   "ouverture": "16 novembre 2026",
+   "date": "2027-01-12",
+   "mois": 1,
+   "cloture": "12 janvier 2027, 15 h (Helsinki)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Second appel pour une exonération de frais : du 25 février au 11 mars 2027.",
+   "lien": "https://www.master-ediss.eu/",
+   "source_dates": "https://www.master-ediss.eu/admission/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "densys-2-0-systemes-energetiques-decentralises",
+   "nom": "DENSYS 2.0, systèmes énergétiques décentralisés",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Université de Lorraine (FR) et partenaires",
+   "domaines": [
+    "Énergie",
+    "Automatique"
+   ],
+   "programmes": [
+    "Decentralised Smart Energy Systems"
+   ],
+   "ouverture": "12 octobre 2026",
+   "date": "2027-01-27",
+   "mois": 1,
+   "cloture": "27 janvier 2027, 18 h (Paris)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://densys.univ-lorraine.fr/",
+   "source_dates": "https://densys.univ-lorraine.fr/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "emai-intelligence-artificielle",
+   "nom": "EMAI, intelligence artificielle",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "UPF Barcelone (ES) et partenaires",
+   "domaines": [
+    "Robotique"
+   ],
+   "programmes": [
+    "Erasmus Mundus Joint Master in Artificial Intelligence"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-02-02",
+   "mois": 2,
+   "cloture": "2 février 2027 (exonération de frais)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Cette date concerne l’exonération de frais ; vérifie l’état de l’appel « bourse complète ».",
+   "lien": "https://www.upf.edu/web/emai/",
+   "source_dates": "https://www.upf.edu/web/emai/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "smaccs-villes-intelligentes",
+   "nom": "SMACCs, villes intelligentes",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Mons (BE), IHU (GR), Pays basque (ES), Vaasa (FI)",
+   "domaines": [
+    "IoT",
+    "Énergie"
+   ],
+   "programmes": [
+    "MSc in Smart Cities and Communities"
+   ],
+   "ouverture": "Ouvert",
+   "date": null,
+   "mois": 2,
+   "cloture": "Ouvert, date à lire sur le site",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Appel « bourse » ouvert pour la rentrée de septembre 2027.",
+   "lien": "https://www.smaccs.eu/",
+   "source_dates": "https://www.smaccs.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "emimep-electronique-micro-ondes-et-photonique",
+   "nom": "EMIMEP, électronique micro-ondes et photonique",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Limoges (FR) et partenaires",
+   "domaines": [
+    "Électronique",
+    "Télécoms",
+    "Microélectronique"
+   ],
+   "programmes": [
+    "European Master for Industry in Microwave Electronics and Photonics"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://www.erasmus-mundus.emimep.eu/",
+   "source_dates": "https://www.erasmus-mundus.emimep.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "ipsrs-photonique-pour-la-securite",
+   "nom": "iPSRS, photonique pour la sécurité",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Saint-Étienne et UPEC (FR), UEF (FI), Vilnius (LT)",
+   "domaines": [
+    "Électronique",
+    "Cybersécurité"
+   ],
+   "programmes": [
+    "Intelligent Photonics for Security, Reliability, Sustainability and Safety"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://master-photonics4security.eu/",
+   "source_dates": "https://master-photonics4security.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "cybersure-cybersecurite-et-assurance",
+   "nom": "CYBERSURE, cybersécurité et assurance",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Consortium européen",
+   "domaines": [
+    "Cybersécurité"
+   ],
+   "programmes": [
+    "Master’s Programme in Cybersecurity and Assurance"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://www.cybersure-master.eu/",
+   "source_dates": "https://www.cybersure-master.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "cybermacs-cybersecurite-appliquee",
+   "nom": "CyberMACS, cybersécurité appliquée",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Consortium européen",
+   "domaines": [
+    "Cybersécurité",
+    "IoT"
+   ],
+   "programmes": [
+    "Master of Applied Cybersecurity"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://cybermacs.eu/",
+   "source_dates": "https://cybermacs.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "eu-core-commande-des-energies-renouvelables",
+   "nom": "EU-CORE, commande des énergies renouvelables",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Centrale Nantes (FR) et partenaires",
+   "domaines": [
+    "Automatique",
+    "Énergie"
+   ],
+   "programmes": [
+    "European Master on Control of Renewable Energy Systems"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 1,
+   "cloture": "≈ fin janvier",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://master-eu-core.ec-nantes.fr/",
+   "source_dates": "https://master-eu-core.ec-nantes.fr/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "dream-systemes-electriques-renouvelables",
+   "nom": "DREAM, systèmes électriques renouvelables",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Centrale Nantes (FR) et partenaires",
+   "domaines": [
+    "Énergie",
+    "Automatique"
+   ],
+   "programmes": [
+    "Dynamics of Renewables-based Power Systems"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 1,
+   "cloture": "≈ fin janvier",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://master-dream.ec-nantes.fr/",
+   "source_dates": "https://master-dream.ec-nantes.fr/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "ipcvai-traitement-dimage-et-vision",
+   "nom": "IPCVai, traitement d’image et vision",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Consortium européen",
+   "domaines": [
+    "Robotique"
+   ],
+   "programmes": [
+    "Image Processing and Computer Vision"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://ipcv.eu/",
+   "source_dates": "https://ipcv.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "meta-4-0-industrie-4-0",
+   "nom": "META 4.0, industrie 4.0",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Consortium européen",
+   "domaines": [
+    "Automatique",
+    "Robotique",
+    "IoT"
+   ],
+   "programmes": [
+    "Manufacturing 4.0 by Intelligent and Sustainable Technologies"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://www.master-meta4-0.eu/",
+   "source_dates": "https://www.master-meta4-0.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "quanteem-technologies-quantiques",
+   "nom": "QuanTEEM+, technologies quantiques",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Consortium européen",
+   "domaines": [
+    "Microélectronique",
+    "Électronique"
+   ],
+   "programmes": [
+    "Quantum Technologies and Engineering"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "",
+   "lien": "https://www.quanteem.eu/",
+   "source_dates": "https://www.quanteem.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "mir-robotique-marine",
+   "nom": "MIR, robotique marine",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Toulon (FR), UJI (ES), NTNU (NO), Lisbonne (PT)",
+   "domaines": [
+    "Robotique",
+    "Automatique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "Marine and Maritime Intelligent Robotics"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": null,
+   "cloture": "Aucune campagne annoncée",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Le site affiche « No upcoming campaigns » au 28 décembre 2026. À surveiller, sans compter dessus pour 2027.",
+   "lien": "https://www.master-mir.eu/",
+   "source_dates": "https://www.master-mir.eu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "ifros-robotique-de-terrain",
+   "nom": "IFRoS, robotique de terrain",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Gérone (ES) et partenaires",
+   "domaines": [
+    "Robotique",
+    "Automatique"
+   ],
+   "programmes": [
+    "Intelligent Field Robotic Systems"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": null,
+   "cloture": "Financement à confirmer",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Niveau B2 à C1 selon le consortium",
+   "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
+   "note": "Le site n’annonce pas d’appel « bourse » 2027. Écris au consortium avant de préparer un dossier.",
+   "lien": "https://ifrosmaster.org/",
+   "source_dates": "https://ifrosmaster.org/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "jemaro-robotique-avancee-europe-japon",
+   "nom": "JEMARO, robotique avancée Europe-Japon",
+   "pays": "France, Italie, Pologne, Japon",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Autofinancé",
+   "montant": "Pas de bourse pour 2027",
+   "etab": "Centrale Nantes, Gênes, Varsovie, Keio",
+   "domaines": [
+    "Robotique",
+    "Automatique"
+   ],
+   "programmes": [
+    "Japan-Europe Master on Advanced Robotics"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-03-10",
+   "mois": 3,
+   "cloture": "10 mars 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Rentrée 2027 en autofinancement uniquement. Ne postule que si tu as un autre financement.",
+   "lien": "https://jemaro.ec-nantes.fr/english-version/admission/deadlines-1",
+   "source_dates": "https://jemaro.ec-nantes.fr/english-version/admission/deadlines-1",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "catalogue-erasmus-mundus",
+   "nom": "Catalogue Erasmus Mundus",
+   "pays": "Europe (multi-pays)",
+   "region": "Europe",
+   "type": "Consortium Erasmus Mundus",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Erasmus Mundus : jusqu’à 1 400 €/mois pendant 24 mois, frais de participation couverts",
+   "etab": "Environ 200 masters conjoints",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique",
+    "Électronique",
+    "Microélectronique",
+    "Automatique",
+    "Télécoms",
+    "Cybersécurité",
+    "Énergie"
+   ],
+   "programmes": [
+    "Recherche par mot-clé dans le catalogue officiel"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 1,
+   "cloture": "≈ janvier à mars selon le master",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Point d’entrée officiel. La plupart des dates tombent en janvier et février.",
+   "lien": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "source_dates": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "france-excellence-eiffel-master",
+   "nom": "France Excellence Eiffel (master)",
+   "pays": "France",
+   "region": "France",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "≈ 1 200 €/mois, frais de scolarité non couverts",
+   "etab": "Campus France, via l’établissement",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique",
+    "Électronique",
+    "Automatique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Domaine « ingénierie et numérique », dans toute école ou université candidate"
+   ],
+   "ouverture": "2 octobre 2026",
+   "date": "2027-01-06",
+   "mois": 1,
+   "cloture": "6 janvier 2027 (dépôt par l’école)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Tu ne déposes pas toi-même : l’école te présente, et ses dates internes (octobre à décembre) sont en général passées.",
+   "lien": "https://www.campusfrance.org/fr/eiffel",
+   "source_dates": "https://www.campusfrance.org/fr/eiffel",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-idex-paris-saclay-master",
+   "nom": "Bourse IDEX Paris-Saclay (master)",
+   "pays": "France",
+   "region": "France",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "≈ 10 000 €/an",
+   "etab": "Université Paris-Saclay",
+   "domaines": [
+    "Embarqué",
+    "Électronique",
+    "Automatique",
+    "Télécoms",
+    "Robotique"
+   ],
+   "programmes": [
+    "M1 International Track in Electrical Engineering",
+    "M2 Systèmes embarqués et traitement de l’information",
+    "M2 Ingénierie des systèmes aéronautiques et spatiaux"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ fin mars (31 mars en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Il faut d’abord être admis dans un master éligible. En 2026, sélection par les formations avant le 25 mars.",
+   "lien": "https://www.universite-paris-saclay.fr/admission/bourses-et-aides-financieres/bourses-internationales-de-master-idex",
+   "source_dates": "https://www.universite-paris-saclay.fr/admission/bourses-et-aides-financieres/bourses-internationales-de-master-idex",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-miai-m1-m2",
+   "nom": "Bourse MIAI (M1-M2)",
+   "pays": "France",
+   "region": "France",
+   "type": "Institut de recherche",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "≈ 10 000 €/an",
+   "etab": "Université Grenoble Alpes, Grenoble INP",
+   "domaines": [
+    "Électronique",
+    "Automatique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters labellisés MIAI, dont électronique et automatique"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 4,
+   "cloture": "≈ 30 avril",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Dossier en français ou en anglais",
+   "pieces": "",
+   "note": "Projet d’étude à orienter IA : IA embarquée, vision, edge AI.",
+   "lien": "https://miai-cluster.univ-grenoble-alpes.fr/",
+   "source_dates": "https://miai-cluster.univ-grenoble-alpes.fr/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "bourses-aniti-m1-m2",
+   "nom": "Bourses ANITI (M1-M2)",
+   "pays": "France",
+   "region": "France",
+   "type": "Institut de recherche",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "≈ 20 bourses par an",
+   "etab": "Université de Toulouse",
+   "domaines": [
+    "Robotique",
+    "Embarqué",
+    "Automatique"
+   ],
+   "programmes": [
+    "Masters labellisés ANITI (liste sur la page)"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 5,
+   "cloture": "≈ début mai (2 mai en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Ouvert à toutes les nationalités, licence obtenue pour le M1.",
+   "lien": "https://aniti.univ-toulouse.fr/en/scholarships/",
+   "source_dates": "https://aniti.univ-toulouse.fr/en/scholarships/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-dexcellence-master-universite-de-toulon",
+   "nom": "Bourse d’excellence master, Université de Toulon",
+   "pays": "France",
+   "region": "France",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "Voir l’appel",
+   "etab": "Université de Toulon",
+   "domaines": [
+    "Robotique",
+    "Embarqué",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Masters de robotique, électronique et ingénierie des systèmes"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 12,
+   "cloture": "≈ début décembre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.univ-tln.fr/",
+   "source_dates": "https://www.univ-tln.fr/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "smarts-up-bourses-de-mobilite-entrante",
+   "nom": "SMARTS-UP, bourses de mobilité entrante",
+   "pays": "France",
+   "region": "France",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "Voir l’appel",
+   "etab": "Université Paris Cité",
+   "domaines": [
+    "Électronique",
+    "IoT"
+   ],
+   "programmes": [
+    "Masters des Graduate Schools participantes"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 1,
+   "cloture": "≈ mi-janvier (15 janvier en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://u-paris.fr/",
+   "source_dates": "https://u-paris.fr/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-du-gouvernement-francais-au-benin",
+   "nom": "Bourses du gouvernement français au Bénin",
+   "pays": "France",
+   "region": "France",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Variable",
+   "montant": "Selon le programme",
+   "etab": "Ambassade de France au Bénin, Campus France",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique",
+    "Électronique",
+    "Automatique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Toutes formations d’ingénierie et du numérique"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ février-mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "À suivre avec ton dossier « Études en France » (Campus France Bénin).",
+   "lien": "https://bj.diplomatie.gouv.fr/fr",
+   "source_dates": "https://bj.diplomatie.gouv.fr/fr",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "master-cybersecurite-des-systemes-embarques-ubs",
+   "nom": "Master Cybersécurité des systèmes embarqués (UBS)",
+   "pays": "France",
+   "region": "France",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Autofinancé",
+   "montant": "Frais universitaires publics ; vérifie les exonérations",
+   "etab": "Université Bretagne Sud, Lorient",
+   "domaines": [
+    "Cybersécurité",
+    "Embarqué",
+    "IoT"
+   ],
+   "programmes": [
+    "Master Cybersécurité des systèmes embarqués"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "Calendrier Études en France",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Formation en français",
+   "pieces": "",
+   "note": "Formation francophone rare, au croisement embarqué et sécurité. À combiner avec une bourse nationale.",
+   "lien": "https://www.univ-ubs.fr/fr/formation-initiale-continue/formations/master-XB/sciences-technologies-sante-STS/master-cyber-securite-des-systemes-embarques-5SCY00_217.html",
+   "source_dates": "https://www.univ-ubs.fr/fr/formation-initiale-continue/formations/master-XB/sciences-technologies-sante-STS/master-cyber-securite-des-systemes-embarques-5SCY00_217.html",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "eth-zurich-bourse-esop",
+   "nom": "ETH Zurich, bourse ESOP",
+   "pays": "Suisse",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "13 500 CHF par semestre dès l’automne 2027, plus exonération",
+   "etab": "ETH Zurich",
+   "domaines": [
+    "Robotique",
+    "Électronique",
+    "Automatique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "MSc Robotics, Systems and Control",
+    "MSc Electrical Engineering and Information Technology"
+   ],
+   "ouverture": "1er novembre 2026",
+   "date": "2026-11-30",
+   "mois": 11,
+   "cloture": "30 novembre 2026 (passé)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Top 10 % de la promotion. Prochaine fenêtre attendue en novembre 2027.",
+   "lien": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "source_dates": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "epfl-excellence-fellowships",
+   "nom": "EPFL Excellence Fellowships",
+   "pays": "Suisse",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Voir l’appel",
+   "etab": "EPFL",
+   "domaines": [
+    "Robotique",
+    "Électronique",
+    "Microélectronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "MSc Robotics",
+    "MSc Electrical and Electronic Engineering",
+    "MSc Microengineering"
+   ],
+   "ouverture": "",
+   "date": "2026-12-15",
+   "mois": 12,
+   "cloture": "15 décembre 2026 (passé)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "À préparer pour décembre 2027.",
+   "lien": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "source_dates": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "university-of-twente-scholarship-uts",
+   "nom": "University of Twente Scholarship (UTS)",
+   "pays": "Pays-Bas",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "3 000 à 22 000 € par an",
+   "etab": "Université de Twente",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "IoT"
+   ],
+   "programmes": [
+    "MSc Embedded Systems",
+    "MSc Robotics",
+    "MSc Electrical Engineering"
+   ],
+   "ouverture": "15 octobre 2026",
+   "date": "2027-04-01",
+   "mois": 4,
+   "cloture": "1er avril 2027, 16 h",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Le MSc Embedded Systems couvre IA embarquée, IoT et systèmes cyber-physiques. Vise une admission dès le 1er février.",
+   "lien": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "source_dates": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "nl-scholarship",
+   "nom": "NL Scholarship",
+   "pays": "Pays-Bas",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "5 000 € la première année",
+   "etab": "Universités néerlandaises participantes",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique"
+   ],
+   "programmes": [
+    "MSc Embedded Systems à Eindhoven (TU/e) et Twente, si l’université participe"
+   ],
+   "ouverture": "Ouvert",
+   "date": null,
+   "mois": 2,
+   "cloture": "Ouvert, date selon l’université",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Ne couvre pas les frais de scolarité hors UE.",
+   "lien": "https://www.studyinnl.org/finances/nl-scholarship",
+   "source_dates": "https://www.studyinnl.org/finances/nl-scholarship",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-dexcellence-tu-delft",
+   "nom": "Bourses d’excellence TU Delft",
+   "pays": "Pays-Bas",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Voir chaque bourse",
+   "etab": "TU Delft",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique"
+   ],
+   "programmes": [
+    "MSc Embedded Systems",
+    "MSc Robotics",
+    "MSc Electrical Engineering"
+   ],
+   "ouverture": "",
+   "date": "2026-12-01",
+   "mois": 12,
+   "cloture": "1er décembre 2026 (passé)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Prochaine fenêtre attendue vers décembre 2027.",
+   "lien": "https://www.tudelft.nl/en/education/practical-matters/scholarships",
+   "source_dates": "https://www.tudelft.nl/en/education/practical-matters/scholarships",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-kth",
+   "nom": "Bourse KTH",
+   "pays": "Suède",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Exonération des frais de scolarité",
+   "etab": "KTH, Stockholm",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Automatique",
+    "Électronique"
+   ],
+   "programmes": [
+    "MSc Embedded Systems",
+    "MSc Systems, Control and Robotics"
+   ],
+   "ouverture": "1er décembre 2026",
+   "date": "2027-01-15",
+   "mois": 1,
+   "cloture": "15 janvier 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "KTH doit être ton premier choix sur universityadmissions.se. Pièces avant le 1er février. Prévois le coût de la vie.",
+   "lien": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+   "source_dates": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-chalmers",
+   "nom": "Bourses Chalmers",
+   "pays": "Suède",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Réduction ou exonération des frais",
+   "etab": "Chalmers, Göteborg",
+   "domaines": [
+    "Embarqué",
+    "Électronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "MSc Embedded Electronic System Design",
+    "MSc Systems, Control and Mechatronics"
+   ],
+   "ouverture": "Mi-décembre 2026",
+   "date": "2027-02-01",
+   "mois": 2,
+   "cloture": "1er février 2027 (master : 15 janvier)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Le portail « bourse » suppose un dossier déposé sur universityadmissions.se avant le 15 janvier.",
+   "lien": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+   "source_dates": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "halmstad-embedded-and-intelligent-systems",
+   "nom": "Halmstad, Embedded and Intelligent Systems",
+   "pays": "Suède",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Réduction de frais à vérifier",
+   "etab": "Université de Halmstad",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "IoT"
+   ],
+   "programmes": [
+    "Master Embedded and Intelligent Systems"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-01-15",
+   "mois": 1,
+   "cloture": "15 janvier 2027 (admission)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.hh.se/english.html",
+   "source_dates": "https://www.hh.se/english.html",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-si-swedish-institute",
+   "nom": "Bourse SI (Swedish Institute)",
+   "pays": "Suède",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais couverts et 12 000 SEK/mois",
+   "etab": "Swedish Institute",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "IoT"
+   ],
+   "programmes": [
+    "Masters suédois éligibles"
+   ],
+   "ouverture": "8 février 2027",
+   "date": "2027-02-24",
+   "mois": 2,
+   "cloture": "8 au 24 février 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "non",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Le Bénin ne figure pas dans la liste officielle des 34 pays pour 2027. Souvent recommandée à tort.",
+   "lien": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "source_dates": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-globale-de-luniversite-de-lund",
+   "nom": "Bourse globale de l’Université de Lund",
+   "pays": "Suède",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Exonération partielle ou totale",
+   "etab": "Université de Lund",
+   "domaines": [
+    "Embarqué",
+    "Microélectronique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Masters en électronique embarquée et communications sans fil"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ mi-février (16 février en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+   "source_dates": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "politecnico-di-milano-bourses-au-merite",
+   "nom": "Politecnico di Milano, bourses au mérite",
+   "pays": "Italie",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Exonération totale, allocation pour certains",
+   "etab": "Politecnico di Milano",
+   "domaines": [
+    "Électronique",
+    "Automatique",
+    "Embarqué",
+    "Télécoms"
+   ],
+   "programmes": [
+    "MSc Electronics Engineering",
+    "MSc Automation and Control Engineering",
+    "MSc Telecommunication Engineering"
+   ],
+   "ouverture": "1er octobre 2026",
+   "date": "2026-12-01",
+   "mois": 12,
+   "cloture": "1er décembre 2026 (passé)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Réservé aux candidats « early bird ». Prochaine fenêtre attendue d’octobre à décembre 2027.",
+   "lien": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+   "source_dates": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": "2027-03-04"
+  },
+  {
+   "id": "politecnico-di-torino-bourses-internationales",
+   "nom": "Politecnico di Torino, bourses internationales",
+   "pays": "Italie",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Voir l’appel",
+   "etab": "Politecnico di Torino",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "Microélectronique"
+   ],
+   "programmes": [
+    "Mechatronic Engineering",
+    "Computer Engineering (systèmes embarqués)",
+    "Electronic Engineering"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ janvier à mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Ajoute la bourse régionale EDISU Piemonte, sur critères de revenus.",
+   "lien": "https://www.polito.it/en/education/master-s-degree-programmes/mechatronic-engineering",
+   "source_dates": "https://www.polito.it/en/education/master-s-degree-programmes/mechatronic-engineering",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "universite-de-padoue-bourse-dexcellence",
+   "nom": "Université de Padoue, bourse d’excellence",
+   "pays": "Italie",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Exonération et allocation",
+   "etab": "Université de Padoue",
+   "domaines": [
+    "Électronique",
+    "Automatique",
+    "Télécoms",
+    "IoT"
+   ],
+   "programmes": [
+    "Masters anglophones d’ingénierie électronique, automatique et ICT"
+   ],
+   "ouverture": "Ouvert",
+   "date": "2027-03-01",
+   "mois": 3,
+   "cloture": "1er mars 2027 (2e appel d’admission)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "La date est celle de l’admission. Vérifie que la bourse d’excellence reste attribuée au second appel.",
+   "lien": "https://www.unipd.it/en",
+   "source_dates": "https://www.unipd.it/en",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-du-gouvernement-italien-maeci",
+   "nom": "Bourses du gouvernement italien (MAECI)",
+   "pays": "Italie",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Allocation mensuelle",
+   "etab": "Universités italiennes",
+   "domaines": [
+    "Électronique",
+    "Robotique",
+    "Automatique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "Tout master italien éligible"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 6,
+   "cloture": "≈ juin",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://studyinitaly.esteri.it/",
+   "source_dates": "https://studyinitaly.esteri.it/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-daad-epos-et-etudes",
+   "nom": "Bourses DAAD (EPOS et études)",
+   "pays": "Allemagne",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "≈ 992 €/mois, assurance et voyage",
+   "etab": "DAAD",
+   "domaines": [
+    "Énergie",
+    "Électronique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "Masters de la liste EPOS",
+    "masters allemands d’ingénierie"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 10,
+   "cloture": "≈ août à novembre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "EPOS demande en général 2 ans d’expérience : plutôt après un premier emploi.",
+   "lien": "https://www.daad.de/en/",
+   "source_dates": "https://www.daad.de/en/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "fondation-heinrich-boll",
+   "nom": "Fondation Heinrich Böll",
+   "pays": "Allemagne",
+   "region": "Europe",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Allocation mensuelle",
+   "etab": "Universités allemandes",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique"
+   ],
+   "programmes": [
+    "Toutes disciplines, dont l’ingénierie"
+   ],
+   "ouverture": "15 janvier 2027",
+   "date": "2027-03-01",
+   "mois": 3,
+   "cloture": "1er mars 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Engagement social et écologique attendu. Second appel : 15 juillet au 1er septembre 2027. Niveau d’allemand à vérifier.",
+   "lien": "https://www.boell.de/en/scholarships",
+   "source_dates": "https://www.boell.de/en/scholarships",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "stipendium-hungaricum",
+   "nom": "Stipendium Hungaricum",
+   "pays": "Hongrie",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, logement",
+   "etab": "Universités hongroises, dont BME Budapest",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "MSc Electrical Engineering",
+    "MSc Mechatronics",
+    "MSc Computer Science Engineering"
+   ],
+   "ouverture": "14 décembre 2026",
+   "date": "2027-01-15",
+   "mois": 1,
+   "cloture": "15 janvier 2027, 14 h",
+   "confiance": "secondaire",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Je n’ai trouvé aucune source citant le Bénin comme pays partenaire. Confirme-le avant d’investir du temps.",
+   "lien": "https://stipendiumhungaricum.hu/",
+   "source_dates": "https://stipendiumhungaricum.hu/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "bourses-master-mind-flandre",
+   "nom": "Bourses Master Mind (Flandre)",
+   "pays": "Belgique",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "5 375 ou 10 750 €/an et réduction de frais",
+   "etab": "KU Leuven, UGent, VUB, UAntwerpen, UHasselt",
+   "domaines": [
+    "Électronique",
+    "Embarqué",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters d’ingénierie en anglais des universités flamandes"
+   ],
+   "ouverture": "Ouvert",
+   "date": null,
+   "mois": 2,
+   "cloture": "Ouvert, date fixée par l’université",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "La demande passe par l’université d’accueil, avant la date flamande.",
+   "lien": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "source_dates": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-ares-belgique-francophone",
+   "nom": "Bourses ARES (Belgique francophone)",
+   "pays": "Belgique",
+   "region": "Europe",
+   "type": "Organisation régionale",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, voyage et séjour",
+   "etab": "Universités et hautes écoles de la Fédération Wallonie-Bruxelles",
+   "domaines": [
+    "Énergie"
+   ],
+   "programmes": [
+    "Masters de spécialisation de la liste ARES"
+   ],
+   "ouverture": "≈ début août",
+   "date": null,
+   "mois": 9,
+   "cloture": "≈ mi-septembre (18 septembre en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Formations en français",
+   "pieces": "",
+   "note": "Le Bénin est éligible. Peu de cursus embarqué : vérifie la liste de l’année.",
+   "lien": "https://www.ares-ac.be/fr/bourses",
+   "source_dates": "https://www.ares-ac.be/fr/bourses",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "turkiye-burslar",
+   "nom": "Türkiye Bursları",
+   "pays": "Turquie",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, logement, vol",
+   "etab": "Universités turques",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "Electrical and Electronics Engineering",
+    "Mechatronics Engineering"
+   ],
+   "ouverture": "10 janvier 2027 (attendu)",
+   "date": "2027-02-20",
+   "mois": 2,
+   "cloture": "20 février 2027 (attendu)",
+   "confiance": "secondaire",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Moins de 30 ans en master. Dates 2027 pas encore publiées par l’organisme.",
+   "lien": "https://www.turkiyeburslari.gov.tr/",
+   "source_dates": "https://www.turkiyeburslari.gov.tr/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-du-gouvernement-roumain",
+   "nom": "Bourses du gouvernement roumain",
+   "pays": "Roumanie",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais et allocation",
+   "etab": "Universités roumaines, dont Politehnica Bucarest",
+   "domaines": [
+    "Électronique",
+    "Automatique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters d’électronique, automatique et robotique"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Année préparatoire de roumain possible",
+   "pieces": "",
+   "note": "",
+   "lien": "https://scholarships.studyinromania.gov.ro/",
+   "source_dates": "https://scholarships.studyinromania.gov.ro/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-nationale-slovaque-nsp",
+   "nom": "Bourse nationale slovaque (NŠP)",
+   "pays": "Slovaquie",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Allocation de séjour",
+   "etab": "Universités slovaques",
+   "domaines": [
+    "Électronique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Séjours d’études et de recherche"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 4,
+   "cloture": "≈ 30 avril, puis 31 octobre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Pour un séjour, pas pour un master complet.",
+   "lien": "https://www.scholarships.sk/",
+   "source_dates": "https://www.scholarships.sk/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-de-luniversite-de-tartu",
+   "nom": "Bourses de l’Université de Tartu",
+   "pays": "Estonie",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Exonération de frais possible",
+   "etab": "Université de Tartu",
+   "domaines": [
+    "Robotique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "MSc Robotics and Computer Engineering"
+   ],
+   "ouverture": "2 janvier 2027",
+   "date": "2027-03-15",
+   "mois": 3,
+   "cloture": "15 mars 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Test en ligne de physique, mathématiques et programmation en avril.",
+   "lien": "https://ut.ee/en/curriculum/robotics-and-computer-engineering",
+   "source_dates": "https://ut.ee/en/curriculum/robotics-and-computer-engineering",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-aalto",
+   "nom": "Bourses Aalto",
+   "pays": "Finlande",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Exonération partielle ou totale",
+   "etab": "Université Aalto",
+   "domaines": [
+    "Automatique",
+    "Électronique",
+    "Robotique",
+    "Énergie"
+   ],
+   "programmes": [
+    "MSc Automation and Electrical Engineering"
+   ],
+   "ouverture": "7 décembre 2026",
+   "date": "2027-01-05",
+   "mois": 1,
+   "cloture": "5 janvier 2027 (admission)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.aalto.fi/en/study-options/automation-and-electrical-engineering-master-of-science-technology",
+   "source_dates": "https://www.aalto.fi/en/study-options/automation-and-electrical-engineering-master-of-science-technology",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "turku-systemes-intelligents-et-robotique",
+   "nom": "Turku, systèmes intelligents et robotique",
+   "pays": "Finlande",
+   "region": "Europe",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Exonération possible",
+   "etab": "Université de Turku",
+   "domaines": [
+    "Robotique",
+    "Embarqué",
+    "IoT"
+   ],
+   "programmes": [
+    "Master’s in ICT, Robotics and Autonomous Systems"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 1,
+   "cloture": "≈ janvier",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-robotics-and",
+   "source_dates": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-robotics-and",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "chevening",
+   "nom": "Chevening",
+   "pays": "Royaume-Uni",
+   "region": "Europe",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, vol",
+   "etab": "Universités britanniques",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "Cybersécurité"
+   ],
+   "programmes": [
+    "MSc d’un an au choix"
+   ],
+   "ouverture": "≈ août",
+   "date": null,
+   "mois": 10,
+   "cloture": "≈ octobre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Demande en général 2 ans d’expérience professionnelle.",
+   "lien": "https://www.chevening.org/",
+   "source_dates": "https://www.chevening.org/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "cmu-africa-ms-ece",
+   "nom": "CMU-Africa, MS ECE",
+   "pays": "Rwanda",
+   "region": "Afrique",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Variable",
+   "montant": "Réductions de frais et bourses selon le dossier",
+   "etab": "Carnegie Mellon University Africa, Kigali",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Électronique",
+    "Télécoms",
+    "Cybersécurité"
+   ],
+   "programmes": [
+    "MS in Electrical and Computer Engineering",
+    "MS in Information Technology",
+    "MS in Engineering Artificial Intelligence"
+   ],
+   "ouverture": "1er octobre 2026",
+   "date": "2027-01-15",
+   "mois": 1,
+   "cloture": "15 janvier 2027 (finale, à confirmer)",
+   "confiance": "secondaire",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "DET, IELTS ou TOEFL",
+   "pieces": "Relevés, CV, lettre, 3 recommandations, test d’anglais",
+   "note": "La date « early » du 15 décembre est passée : les frais de test ne sont plus pris en charge.",
+   "lien": "https://www.africa.engineering.cmu.edu/",
+   "source_dates": "https://www.africa.engineering.cmu.edu/education/admissions/guidelines/step-3.html",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "mastercard-foundation-scholars-a-cmu-africa",
+   "nom": "Mastercard Foundation Scholars à CMU-Africa",
+   "pays": "Rwanda",
+   "region": "Afrique",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, ordinateur, voyage",
+   "etab": "Carnegie Mellon University Africa",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Électronique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Tous les masters de CMU-Africa"
+   ],
+   "ouverture": "",
+   "date": "2027-01-15",
+   "mois": 1,
+   "cloture": "15 janvier 2027 (avec l’admission, à confirmer)",
+   "confiance": "secondaire",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Le formulaire financier est envoyé après la candidature.",
+   "lien": "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+   "source_dates": "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "mastercard-foundation-scholars-a-uct",
+   "nom": "Mastercard Foundation Scholars à UCT",
+   "pays": "Afrique du Sud",
+   "region": "Afrique",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, logement, allocation",
+   "etab": "University of Cape Town",
+   "domaines": [
+    "Électronique",
+    "Robotique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Masters d’Electrical Engineering"
+   ],
+   "ouverture": "",
+   "date": "2026-10-31",
+   "mois": 10,
+   "cloture": "31 octobre 2026 (passé)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Prochain appel attendu vers octobre 2027.",
+   "lien": "https://www.uct.ac.za/mastercardfdn/apply-mastercard-foundation-scholars-program",
+   "source_dates": "https://www.uct.ac.za/mastercardfdn/apply-mastercard-foundation-scholars-program",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "reseau-mastercard-foundation-scholars",
+   "nom": "Réseau Mastercard Foundation Scholars",
+   "pays": "Afrique et monde",
+   "region": "Afrique",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, logement, allocation",
+   "etab": "Universités partenaires",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique",
+    "Électronique"
+   ],
+   "programmes": [
+    "Programmes d’ingénierie des universités partenaires"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": null,
+   "cloture": "Variable selon l’université",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Page officielle des partenaires : chaque université a son propre calendrier.",
+   "lien": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/",
+   "source_dates": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "mandela-rhodes",
+   "nom": "Mandela Rhodes",
+   "pays": "Afrique du Sud",
+   "region": "Afrique",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "L3 / Honours",
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, logement, allocation, vol",
+   "etab": "Universités sud-africaines",
+   "domaines": [
+    "Électronique",
+    "Robotique",
+    "Automatique",
+    "Embarqué"
+   ],
+   "programmes": [
+    "Honours ou master, toutes disciplines"
+   ],
+   "ouverture": "9 mars 2027",
+   "date": "2027-04-14",
+   "mois": 4,
+   "cloture": "14 avril 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Niveau universitaire en anglais",
+   "pieces": "Relevés, essais, recommandations",
+   "note": "De 19 à 29 ans. Licence achevée avant le 1er janvier 2028 : idéal pour un étudiant en L3. Rentrée 2028.",
+   "lien": "https://www.mandelarhodes.org/scholarship/apply/",
+   "source_dates": "https://www.mandelarhodes.org/scholarship/apply/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "universite-panafricaine-pausti",
+   "nom": "Université panafricaine (PAUSTI)",
+   "pays": "Kenya",
+   "region": "Afrique",
+   "type": "Organisation régionale",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, voyage",
+   "etab": "PAUSTI, Nairobi",
+   "domaines": [
+    "Électronique",
+    "Robotique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "MSc Electrical Engineering",
+    "MSc Mechatronic Engineering"
+   ],
+   "ouverture": "≈ mi-novembre",
+   "date": null,
+   "mois": 12,
+   "cloture": "≈ mi-décembre (15 décembre en 2025)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "PAUSTI n’aurait pas recruté au dernier appel : confirme sa réouverture.",
+   "lien": "https://pau-au.africa/",
+   "source_dates": "https://pau-au.africa/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "mobilite-academique-intra-africaine",
+   "nom": "Mobilité académique intra-africaine",
+   "pays": "Afrique (multi-pays)",
+   "region": "Afrique",
+   "type": "Organisation régionale",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, voyage",
+   "etab": "Consortiums d’universités africaines",
+   "domaines": [
+    "Énergie",
+    "Électronique",
+    "IoT"
+   ],
+   "programmes": [
+    "Selon les consortiums ouverts"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 9,
+   "cloture": "≈ septembre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.eacea.ec.europa.eu/scholarships_en",
+   "source_dates": "https://www.eacea.ec.europa.eu/scholarships_en",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-uemoa",
+   "nom": "Bourse UEMOA",
+   "pays": "Afrique de l’Ouest",
+   "region": "Afrique",
+   "type": "Organisation régionale",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Allocation et frais",
+   "etab": "Centres d’excellence de l’UEMOA",
+   "domaines": [
+    "Électronique",
+    "Télécoms",
+    "Énergie"
+   ],
+   "programmes": [
+    "Filières scientifiques et techniques retenues par l’appel"
+   ],
+   "ouverture": "≈ fin juillet",
+   "date": null,
+   "mois": 8,
+   "cloture": "≈ mi-août",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Dossier en français",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.uemoa.int/fr/appel-candidature",
+   "source_dates": "https://www.uemoa.int/fr/appel-candidature",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "bourses-de-cooperation-marocaine-amci",
+   "nom": "Bourses de coopération marocaine (AMCI)",
+   "pays": "Maroc",
+   "region": "Afrique",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "L3 / Cycle ingénieur",
+    "Master"
+   ],
+   "financement": "Partiel",
+   "montant": "Exonération et allocation",
+   "etab": "Écoles et universités publiques marocaines",
+   "domaines": [
+    "Embarqué",
+    "Télécoms",
+    "Électronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "Masters et cycles d’ingénieur (INPT, ENSA, EMI)"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 6,
+   "cloture": "≈ avril à juillet, via le ministère",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Formations en français",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.amci.ma/",
+   "source_dates": "https://www.amci.ma/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourses-et-aides-universitaires-du-benin-dbau",
+   "nom": "Bourses et aides universitaires du Bénin (DBAU)",
+   "pays": "Bénin",
+   "region": "Afrique",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "L3 / Licence",
+    "Master"
+   ],
+   "financement": "Variable",
+   "montant": "Allocations universitaires",
+   "etab": "Universités publiques du Bénin",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Électronique"
+   ],
+   "programmes": [
+    "Toutes filières"
+   ],
+   "ouverture": "Octobre 2026",
+   "date": "2027-02-05",
+   "mois": 2,
+   "cloture": "5 février 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Aucun",
+   "pieces": "",
+   "note": "Demande en ligne. Le site relaie aussi les appels internationaux ouverts aux Béninois.",
+   "lien": "https://bourses.enseignementsuperieur.gouv.bj/",
+   "source_dates": "https://bourses.enseignementsuperieur.gouv.bj/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "kaust-fellowship",
+   "nom": "KAUST Fellowship",
+   "pays": "Arabie saoudite",
+   "region": "Asie & Moyen-Orient",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation mensuelle, logement, assurance",
+   "etab": "KAUST, Thuwal",
+   "domaines": [
+    "Électronique",
+    "Microélectronique",
+    "Robotique",
+    "Télécoms",
+    "Automatique"
+   ],
+   "programmes": [
+    "MS Electrical and Computer Engineering"
+   ],
+   "ouverture": "28 septembre 2026",
+   "date": "2027-01-03",
+   "mois": 1,
+   "cloture": "3 janvier 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "TOEFL ou IELTS",
+   "pieces": "",
+   "note": "Pas de dossier « bourse » séparé : plus de 90 % des admis sont financés.",
+   "lien": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+   "source_dates": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-chinoise-contingent-du-benin",
+   "nom": "Bourse chinoise, contingent du Bénin",
+   "pays": "Chine",
+   "region": "Asie & Moyen-Orient",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "L3 / Licence",
+    "Master",
+    "Doctorat"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, logement, allocation",
+   "etab": "Universités chinoises, via la DBAU",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique",
+    "Électronique",
+    "Automatique",
+    "Télécoms"
+   ],
+   "programmes": [
+    "Licence, master ou doctorat, domaines variés"
+   ],
+   "ouverture": "",
+   "date": "2027-01-12",
+   "mois": 1,
+   "cloture": "12 janvier 2027, 12 h 30 (dépôt à la DBAU)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Anglais ou chinois selon le programme",
+   "pieces": "",
+   "note": "7 bourses réservées aux Béninois. Moins de 35 ans pour le master. Il ne faut pas être boursier en cours d’une université publique du Bénin.",
+   "lien": "https://bourses.enseignementsuperieur.gouv.bj/bourse-chinoise-2027-2028/",
+   "source_dates": "https://bourses.enseignementsuperieur.gouv.bj/bourse-chinoise-2027-2028/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "bourse-chinoise-pour-les-pays-de-loci",
+   "nom": "Bourse chinoise pour les pays de l’OCI",
+   "pays": "Chine",
+   "region": "Asie & Moyen-Orient",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "L3 / Licence",
+    "Master",
+    "Doctorat"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, logement, allocation",
+   "etab": "Universités chinoises partenaires",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "IoT"
+   ],
+   "programmes": [
+    "Licence, master et doctorat"
+   ],
+   "ouverture": "Décembre 2026",
+   "date": null,
+   "mois": 2,
+   "cloture": "Ouvert, date dans le communiqué",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "20 bourses pour l’ensemble des pays membres de l’OCI, dont le Bénin.",
+   "lien": "https://bourses.enseignementsuperieur.gouv.bj/bourses-du-gouvernement-chinois-pour-les-etats-membres-de-loci-2027-2028/",
+   "source_dates": "https://bourses.enseignementsuperieur.gouv.bj/bourses-du-gouvernement-chinois-pour-les-etats-membres-de-loci-2027-2028/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "cas-anso-bourse-pour-jeunes-talents",
+   "nom": "CAS-ANSO, bourse pour jeunes talents",
+   "pays": "Chine",
+   "region": "Asie & Moyen-Orient",
+   "type": "Institut de recherche",
+   "niveaux": [
+    "Master",
+    "Doctorat"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, voyage",
+   "etab": "USTC et UCAS",
+   "domaines": [
+    "Électronique",
+    "Microélectronique",
+    "Automatique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters et doctorats de l’USTC et de l’UCAS"
+   ],
+   "ouverture": "17 novembre 2026",
+   "date": "2027-02-28",
+   "mois": 2,
+   "cloture": "28 février 2027 (Pékin)",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Anglais ou chinois",
+   "pieces": "",
+   "note": "Né après le 1er janvier 1997 pour le master. Contacter un encadrant à l’avance aide beaucoup.",
+   "lien": "https://www.anso.org.cn/programmes/talent/scholarship/",
+   "source_dates": "https://www.anso.org.cn/programmes/talent/scholarship/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "banque-islamique-de-developpement-bid",
+   "nom": "Banque islamique de développement (BID)",
+   "pays": "International",
+   "region": "Monde",
+   "type": "Organisation régionale",
+   "niveaux": [
+    "L3 / Licence",
+    "Master",
+    "Doctorat"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, voyage",
+   "etab": "Universités partenaires de la BID",
+   "domaines": [
+    "Énergie",
+    "Électronique",
+    "IoT"
+   ],
+   "programmes": [
+    "Master ès sciences",
+    "doctorat et post-doctorat en hautes technologies"
+   ],
+   "ouverture": "Décembre 2026",
+   "date": "2027-01-08",
+   "mois": 1,
+   "cloture": "8 janvier 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Le Bénin est pays membre. Candidature uniquement en ligne, sans dossier papier.",
+   "lien": "https://www.isdb.org/scholarships",
+   "source_dates": "https://bourses.enseignementsuperieur.gouv.bj/banque-islamique-de-developpement-bid-appel-a-candidatures-pour-les-bourses-detudes-2027-2028/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "mext-bourse-du-gouvernement-japonais",
+   "nom": "MEXT, bourse du gouvernement japonais",
+   "pays": "Japon",
+   "region": "Asie & Moyen-Orient",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, ≈ 145 000 JPY/mois, vol",
+   "etab": "Universités japonaises, via l’ambassade au Bénin",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique",
+    "Électronique",
+    "Microélectronique"
+   ],
+   "programmes": [
+    "Research Students, puis master : Tokyo, Kyoto, Tohoku, Science Tokyo, Nagoya…"
+   ],
+   "ouverture": "≈ début mai",
+   "date": null,
+   "mois": 6,
+   "cloture": "≈ début juin (3 juin en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Anglais ou japonais",
+   "pieces": "Plan de recherche, relevés, recommandation, certificat médical",
+   "note": "Dossier papier à l’ambassade du Japon à Cotonou. Commence le plan de recherche dès février.",
+   "lien": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "source_dates": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "global-korea-scholarship-gks-master",
+   "nom": "Global Korea Scholarship (GKS), master",
+   "pays": "Corée du Sud",
+   "region": "Asie & Moyen-Orient",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, vol, année de langue",
+   "etab": "Universités coréennes",
+   "domaines": [
+    "Embarqué",
+    "Robotique",
+    "Électronique",
+    "Microélectronique"
+   ],
+   "programmes": [
+    "Masters d’Electrical Engineering, Robotics et Semiconductor"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ février-mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Anglais ou coréen",
+   "pieces": "",
+   "note": "Une place pour le Bénin par la voie ambassade en 2026. La voie université ouvre d’autres chances.",
+   "lien": "https://www.studyinkorea.go.kr/",
+   "source_dates": "https://www.studyinkorea.go.kr/",
+   "prioritaire": true,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "kaist-bourse-internationale",
+   "nom": "KAIST, bourse internationale",
+   "pays": "Corée du Sud",
+   "region": "Asie & Moyen-Orient",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais et allocation",
+   "etab": "KAIST, Daejeon",
+   "domaines": [
+    "Robotique",
+    "Électronique",
+    "Microélectronique"
+   ],
+   "programmes": [
+    "Robotics Program",
+    "Electrical Engineering",
+    "Semiconductor"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ mars, puis ≈ septembre-octobre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://admission.kaist.ac.kr/intl-graduate/",
+   "source_dates": "https://admission.kaist.ac.kr/intl-graduate/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "kau-bourse-king-abdulaziz",
+   "nom": "KAU, bourse King Abdulaziz",
+   "pays": "Arabie saoudite",
+   "region": "Asie & Moyen-Orient",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, logement, allocation",
+   "etab": "King Abdulaziz University",
+   "domaines": [
+    "Électronique",
+    "Automatique"
+   ],
+   "programmes": [
+    "Masters d’Electrical and Computer Engineering"
+   ],
+   "ouverture": "≈ mai",
+   "date": null,
+   "mois": 10,
+   "cloture": "≈ mi-octobre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://kau.edu.sa/en/page/scholarship",
+   "source_dates": "https://kau.edu.sa/en/page/scholarship",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "kfupm-etudes-superieures",
+   "nom": "KFUPM, études supérieures",
+   "pays": "Arabie saoudite",
+   "region": "Asie & Moyen-Orient",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, logement",
+   "etab": "KFUPM, Dhahran",
+   "domaines": [
+    "Électronique",
+    "Automatique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters d’Electrical Engineering et Control"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "Voir le calendrier du site",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://cgis.kfupm.edu.sa/",
+   "source_dates": "https://cgis.kfupm.edu.sa/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "khalifa-university",
+   "nom": "Khalifa University",
+   "pays": "Émirats arabes unis",
+   "region": "Asie & Moyen-Orient",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais et allocation",
+   "etab": "Khalifa University, Abou Dabi",
+   "domaines": [
+    "Robotique",
+    "Électronique",
+    "Microélectronique"
+   ],
+   "programmes": [
+    "Masters d’Electrical and Computer Engineering, robotique"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ janvier à avril",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://www.ku.ac.ae/graduate-admissions-contact",
+   "source_dates": "https://www.ku.ac.ae/graduate-admissions-contact",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "mbzuai-master-en-robotique",
+   "nom": "MBZUAI, master en robotique",
+   "pays": "Émirats arabes unis",
+   "region": "Asie & Moyen-Orient",
+   "type": "Université & école",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, logement",
+   "etab": "MBZUAI, Abou Dabi",
+   "domaines": [
+    "Robotique"
+   ],
+   "programmes": [
+    "MSc Robotics"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 12,
+   "cloture": "≈ mi-décembre",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "",
+   "lien": "https://mbzuai.ac.ae/",
+   "source_dates": "https://mbzuai.ac.ae/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true
+  },
+  {
+   "id": "bourses-taiwanicdf",
+   "nom": "Bourses TaiwanICDF",
+   "pays": "Taïwan",
+   "region": "Asie & Moyen-Orient",
+   "type": "Gouvernement & ambassade",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, vol",
+   "etab": "Universités taïwanaises",
+   "domaines": [
+    "Électronique",
+    "Microélectronique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters d’ingénierie partenaires"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ mi-mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "non",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Réservée aux pays partenaires de Taïwan. Le Bénin n’entretient pas de relations diplomatiques avec Taïwan.",
+   "lien": "https://www.icdf.org.tw/",
+   "source_dates": "https://www.icdf.org.tw/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "rhodes-afrique-de-louest",
+   "nom": "Rhodes, Afrique de l’Ouest",
+   "pays": "Royaume-Uni",
+   "region": "Europe",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "Master",
+    "Doctorat"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, vol",
+   "etab": "Université d’Oxford",
+   "domaines": [
+    "Électronique",
+    "Robotique"
+   ],
+   "programmes": [
+    "Masters et doctorats d’Oxford"
+   ],
+   "ouverture": "≈ juin",
+   "date": null,
+   "mois": 8,
+   "cloture": "≈ fin août (27 août en 2026)",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Très sélectif : excellence académique et leadership.",
+   "lien": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/west-africa/",
+   "source_dates": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/west-africa/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "banque-mondiale-jj-wbgsp",
+   "nom": "Banque mondiale, JJ/WBGSP",
+   "pays": "International",
+   "region": "Monde",
+   "type": "Organisation régionale",
+   "niveaux": [
+    "Master"
+   ],
+   "financement": "Complet",
+   "montant": "Frais, allocation, vol, assurance",
+   "etab": "44 masters partenaires",
+   "domaines": [
+    "Énergie"
+   ],
+   "programmes": [
+    "Masters liés au développement"
+   ],
+   "ouverture": "18 janvier 2027",
+   "date": "2027-02-26",
+   "mois": 2,
+   "cloture": "26 février 2027, puis 21 mai 2027",
+   "confiance": "officiel",
+   "verifie_le": "2026-12-28",
+   "benin": "a_verifier",
+   "anglais": "Selon le programme",
+   "pieces": "",
+   "note": "Demande une licence d’au moins 3 ans et 3 ans d’expérience : pas pour une L3.",
+   "lien": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+   "source_dates": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "google-summer-of-code",
+   "nom": "Google Summer of Code",
+   "pays": "En ligne",
+   "region": "Monde",
+   "type": "Entreprise & open source",
+   "niveaux": [
+    "L3 / Licence",
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "Allocation selon le pays et la durée",
+   "etab": "Google et organisations open source",
+   "domaines": [
+    "Embarqué",
+    "IoT",
+    "Robotique"
+   ],
+   "programmes": [
+    "Projets possibles en RTOS, robotique ou vision selon les organisations"
+   ],
+   "ouverture": "Organisations : 27 janvier au 11 février 2027",
+   "date": null,
+   "mois": 3,
+   "cloture": "≈ fin mars",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "oui",
+   "anglais": "Anglais écrit",
+   "pieces": "",
+   "note": "Pas une bourse d’études, mais un vrai plus pour ton dossier. Contacte l’organisation dès février.",
+   "lien": "https://developers.google.com/open-source/gsoc/timeline",
+   "source_dates": "https://developers.google.com/open-source/gsoc/timeline",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  },
+  {
+   "id": "outreachy",
+   "nom": "Outreachy",
+   "pays": "En ligne",
+   "region": "Monde",
+   "type": "Fondation & ONG",
+   "niveaux": [
+    "L3 / Licence",
+    "Master"
+   ],
+   "financement": "Complément",
+   "montant": "≈ 7 000 USD par stage",
+   "etab": "Software Freedom Conservancy",
+   "domaines": [
+    "Embarqué",
+    "IoT"
+   ],
+   "programmes": [
+    "Stages open source rémunérés de 3 mois"
+   ],
+   "ouverture": "",
+   "date": null,
+   "mois": 2,
+   "cloture": "≈ début février, puis ≈ août",
+   "confiance": "estime",
+   "verifie_le": null,
+   "benin": "a_verifier",
+   "anglais": "Anglais écrit",
+   "pieces": "",
+   "note": "Destiné aux personnes sous-représentées dans la tech.",
+   "lien": "https://www.outreachy.org/apply/",
+   "source_dates": "https://www.outreachy.org/apply/",
+   "prioritaire": false,
+   "origine": "selection",
+   "lien_ok": true,
+   "signal": null
+  }
+ ]
+}

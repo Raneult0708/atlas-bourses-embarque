@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas des bourses embarqué, IoT et robotique</title>
+<meta name="description" content="Bourses et masters financés en systèmes embarqués, IoT, robotique et électronique, pour les étudiants du Bénin et d'Afrique. Dates vérifiées automatiquement chaque jour.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atlas des bourses embarqué, IoT et robotique">
+<meta property="og:description" content="Masters financés, formations exactes et dates vérifiées chaque jour.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23123f8c'/%3E%3Cpath d='M4 21h6V10h7v11h5V10h6' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0c1424);--band:light-dark(#123f8c,#102a5c);--onband:#fff;--soft:light-dark(#eef2fa,#16213a);
+--card:light-dark(#fff,#121c31);--ink:light-dark(#101a2e,#e9eefa);--mute:light-dark(#53607a,#a3b0ca);--line:light-dark(#cdd6e8,#2b3a5a);
+--blue:light-dark(#123f8c,#8fb4ff);--cu:light-dark(#b4490f,#ffa067);--cu2:#ffb37d;--ok:light-dark(#176b45,#6fd6a4);--bad:light-dark(#a8231c,#ff9c92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1,h2,h3,h4,p{margin:0}h1,h2{font-stretch:78%;font-weight:800;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--blue)}button,input,select{font:inherit;color:inherit}
+button,select,input,.btn{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:4px;padding:8px 14px}
+button,.btn{cursor:pointer}:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+header{background:var(--band);color:var(--onband)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:14px;font-weight:600}
+nav a{color:#fff;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}nav div{display:flex;flex-wrap:wrap;gap:0 24px}
+.hero{padding-block:clamp(20px,4vw,48px) 0}
+.hero h1{font-size:clamp(2.1rem,5.6vw,4.2rem);max-width:17ch}
+.hero .lead{max-width:62ch;margin:16px 0 0;font-size:1.08rem;color:#dbe6ff}
+.facts{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:18px}.facts b{font-size:1.5rem;font-stretch:80%;margin-right:6px}
+.chrono{margin-top:30px;padding-block:18px 26px;border-top:1px solid #ffffff40}
+.chrono h2{font-size:1.35rem;margin-bottom:6px}
+.tr{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 92px;gap:14px;align-items:center;min-height:44px;color:#fff;text-decoration:none;border-bottom:1px solid #ffffff26}
+.tr:hover{background:#ffffff14}.tr span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tr svg{width:100%;height:26px;display:block}.tr b{text-align:right;color:var(--cu2)}
+.band{background:var(--soft)}section{padding-block:clamp(28px,4vw,52px)}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem)}.sub{color:var(--mute);margin:8px 0 18px;max-width:68ch}
+.dom{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.dom button{display:flex;justify-content:space-between;gap:8px;text-align:left;font-weight:600;padding:14px}
+[aria-pressed=true]{background:var(--band)!important;color:#fff!important;border-color:var(--band)!important}[aria-pressed=true] i{color:#fff}
+i{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;font-weight:500}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px;list-style:none;padding:0;margin:0}
+.news li{padding:12px 0;border-bottom:1px solid var(--line)}.news small{display:block;color:var(--mute);font-size:.875rem}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line);padding-block:10px}
+.bar .w{display:flex;flex-wrap:wrap;gap:8px}.bar input{flex:1 1 240px;font-size:16px}
+.cal{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin-block:18px}
+.cal button{padding:4px 0;display:grid;grid-template-rows:20px 44px 20px;font-size:.8125rem;text-align:center}
+.cal u{display:flex;align-items:end;justify-content:center;text-decoration:none}.cal u::after{content:"";width:56%;height:var(--h);background:var(--cu)}
+.filters{display:grid;gap:10px;margin-bottom:18px}.filters[hidden]{display:none}
+.fg{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;align-items:start}.fg>b{padding-top:9px;font-size:.9375rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:4px 12px;min-height:40px;font-size:.9375rem}
+.count{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;padding-block:8px}
+.gh{display:flex;align-items:baseline;gap:12px;margin:26px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--ink)}.gh h3{font-size:1.35rem;font-stretch:82%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;overflow:hidden}
+.card>div{padding:14px 16px}.when{background:var(--soft);display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.when b{font-stretch:85%;font-size:1.1rem}.when span{white-space:nowrap;font-weight:600}.hot b,.hot span{color:var(--cu)}.past b,.past span{color:var(--mute)}
+.card h4{font-size:1.14rem;line-height:1.25;padding-right:4px}.top{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.star{border:0;background:none;font-size:1.5rem;line-height:1;padding:4px;min-width:44px;margin:-8px -8px 0 0;color:var(--cu)}.star[aria-pressed=true]{background:none!important;color:var(--cu)!important}
+.body{flex:1;display:grid;gap:10px;align-content:start}.mute{color:var(--mute);font-size:.9375rem}
+.prog{list-style:none;margin:0;padding:0;font-weight:600}.prog li{padding:3px 0 3px 16px;position:relative}.prog li::before{content:"";position:absolute;left:0;top:12px;width:8px;height:4px;background:var(--cu)}
+.tags{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.9rem}.y{color:var(--ok);font-weight:600}.n{color:var(--bad);font-weight:700}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--blue);font-weight:600}dl{margin:0;font-size:.95rem}dt{font-weight:700;margin-top:8px}dd{margin:0}
+.foot{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}.foot .btn{text-decoration:none;font-weight:600;display:inline-flex;align-items:center}.foot .go{background:var(--band);color:#fff;border-color:var(--band)}
+.sig{color:var(--cu);font-weight:600;font-size:.9375rem}.empty{padding:40px 0;font-size:1.1rem}
+footer{background:var(--band);color:#fff;padding-block:32px}footer a{color:#fff}footer p{max-width:75ch;margin-bottom:10px}
+@media(max-width:640px){.tr{grid-template-columns:minmax(0,1fr) 74px}.tr svg{display:none}.fg{grid-template-columns:1fr;gap:4px}.cal{grid-template-columns:repeat(7,minmax(0,1fr))}.bar input{flex-basis:100%}.bar select,.bar button{flex:1}.bar{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav><span style="padding:10px 0">Atlas des bourses SEIoT</span><div><a href="#domaines">Domaines</a><a href="#nouveaux">Nouveaux appels</a><a href="#resultats">Toutes les bourses</a></div></nav>
+<div class="hero">
+<h1>Bourses en embarqué, IoT et robotique</h1>
+<p class="lead">Chaque fiche nomme les formations exactes de ton domaine, dit si le Bénin est éligible et indique d’où vient la date. Les pages officielles sont relues chaque jour.</p>
+<div class="facts" id="facts"></div>
+<div class="chrono"><h2>Ce qui ferme bientôt</h2><div id="chrono"></div></div>
+</div></div></header>
+<main>
+<section id="domaines"><div class="w"><h2>Choisis ton domaine</h2><p class="sub">Un clic filtre la liste. Tu peux en combiner plusieurs.</p><div class="dom" id="dom"></div></div></section>
+<section class="band" id="nouveaux"><div class="w"><h2>Nouveaux appels repérés</h2><p class="sub">Relevés automatiquement sur le site du ministère béninois (DBAU) et dans le catalogue Erasmus Mundus. Tous domaines confondus.</p><ul class="news" id="news"></ul></div></section>
+<div class="bar" id="resultats"><div class="w">
+<input id="q" type="search" placeholder="Chercher : Suède, mécatronique, KAUST…" aria-label="Chercher" autocomplete="off">
+<select id="grp" aria-label="Regrouper"><option value="etat">Par échéance</option><option value="region">Par région</option><option value="type">Par organisme</option><option value="financement">Par financement</option></select>
+<button id="tf" aria-expanded="true" aria-controls="filters">Filtres</button><button id="reset">Effacer</button></div></div>
+<div class="w">
+<div class="cal" id="cal" aria-label="Clôtures par mois"></div>
+<div class="filters" id="filters"></div>
+<div class="count"><span aria-live="polite"><b id="n"></b></span><button id="ics">Exporter ma sélection vers l’agenda</button></div>
+<div id="out"></div>
+</div></main>
+<footer style="margin-top:48px"><div class="w">
+<p><b>Confirme toujours sur le site officiel avant de postuler.</b> « Date officielle » : lue sur la page du programme. « Source tierce » : relevée ailleurs. « Date estimée » : d’après les années passées.</p>
+<p id="maj"></p>
+<p>Idée inspirée de l’<a href="https://study-aboard-2027.vercel.app/">Atlas des bourses IA</a> d’Arix. Une erreur ou une bourse à ajouter ? <a id="issue" href="https://github.com/Raneult0708/atlas-bourses-embarque/issues">Signale-la sur GitHub</a>.</p>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^https?:\/\//.test(u)?esc(u):'#',norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const M=['jan','fév','mars','avr','mai','juin','juil','août','sept','oct','nov','déc'];
+const DOM=['Embarqué','IoT','Robotique','Électronique','Microélectronique','Automatique','Télécoms','Cybersécurité','Énergie'];
+const CONF={officiel:'Date officielle',secondaire:'Source tierce',estime:'Date estimée',auto:'Ajout automatique, à vérifier'};
+const BEN={oui:'Ouvert aux Béninois',a_verifier:'Bénin à vérifier',non:'Bénin non éligible'};
+const ETATS=['Ferme dans les 30 jours','Ferme dans les 3 mois','Plus tard','Sans date précise','Session passée, à préparer'];
+const F={domaines:['Domaine',DOM],region:['Région',['Afrique','France','Europe','Asie & Moyen-Orient','Amérique du Nord','Monde']],financement:['Financement',['Complet','Partiel','Complément','Variable','Autofinancé']],benin:['Bénin',Object.keys(BEN),BEN],confiance:['Fiabilité',Object.keys(CONF),CONF],niv:['Niveau',['Dès la L3','Master','Doctorat']]};
+const S={q:'',pri:false,fav:false,mois:new Set()};for(const k in F)S[k]=new Set();
+let D=[],fav=new Set();try{fav=new Set(JSON.parse(localStorage.getItem('atlas-seiot'))||[])}catch(e){}
+const now=new Date();now.setHours(0,0,0,0);
+const day=s=>new Date(s+'T00:00');
+function prep(b){
+ b.niv=[...new Set(b.niveaux.map(n=>n.startsWith('L3')?'Dès la L3':n))];
+ b.j=b.date?Math.round((day(b.date)-now)/864e5):null;
+ const dm=b.mois?(b.mois-1-now.getMonth()+12)%12:null;
+ if(b.j!==null&&b.j>=0){b.e=b.j<=30?0:b.j<=92?1:2;b.r=b.j;b.txt=b.j===0?'aujourd’hui':b.j===1?'demain':'dans '+b.j+' jours'}
+ else if(b.j!==null){b.e=4;b.r=2000-b.j;b.txt='passée'}
+ else if(dm!==null){b.e=dm<=2?1:2;b.r=dm*30.4+20;b.txt=dm?'≈ dans '+dm+' mois':'≈ ce mois-ci'}
+ else{b.e=3;b.r=1500;b.txt=''}
+ b.etat=ETATS[b.e];b.s=norm([b.nom,b.pays,b.etab,b.type,b.region,b.note,...b.programmes,...b.domaines].join(' '));return b}
+function hit(b,sauf){
+ for(const w of norm(S.q).split(/\s+/))if(w&&!b.s.includes(w))return false;
+ for(const k in F)if(k!==sauf&&S[k].size&&![].concat(b[k]).some(v=>S[k].has(v)))return false;
+ if(sauf!=='mois'&&S.mois.size&&!S.mois.has(b.mois||0))return false;
+ return(!S.pri||b.prioritaire)&&(!S.fav||fav.has(b.id))}
+const nb=(k,v)=>D.filter(b=>hit(b,k)&&(k==='mois'?(b.mois||0)===v:[].concat(b[k]).includes(v))).length;
+function card(b){const f=fav.has(b.id);
+return `<article class="card" id="f-${esc(b.id)}"><div class="when ${b.e===0?'hot':b.e===4?'past':''}"><b>${esc(b.cloture)}</b><span>${b.txt}</span></div>
+<div class="body"><div class="top"><h4>${esc(b.nom)}</h4><button class="star" data-fav="${esc(b.id)}" aria-pressed="${f}" aria-label="Suivre ${esc(b.nom)}">${f?'★':'☆'}</button></div>
+<p class="mute">${esc(b.pays)}. ${esc(b.etab)}</p>
+<ul class="prog">${b.programmes.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+<p><b>${esc(b.financement)}</b> : ${esc(b.montant)}</p>
+<div class="tags"><span class="${b.benin==='oui'?'y':b.benin==='non'?'n':'mute'}">${BEN[b.benin]}</span><span class="mute">${CONF[b.confiance]}${b.verifie_le?', vue le '+day(b.verifie_le).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</span></div>
+${b.signal?`<p class="sig">La page mentionne aussi le ${day(b.signal).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})} : à vérifier.</p>`:''}
+<details><summary>Conseil, pièces et anglais</summary><dl>${[['Conseil',b.note],['Ouverture',b.ouverture],['Anglais',b.anglais],['Pièces',b.pieces],['Domaines',b.domaines.join(', ')]].filter(x=>x[1]).map(x=>`<dt>${x[0]}</dt><dd>${esc(x[1])}</dd>`).join('')}${b.lien_ok===false?'<dt>Lien</dt><dd>Page non vérifiable automatiquement.</dd>':''}</dl></details></div>
+<div class="foot"><a class="btn go" href="${url(b.lien)}" target="_blank" rel="noopener">Site officiel</a>${b.j>=0&&b.date?`<button data-ics="${esc(b.id)}">Agenda</button>`:''}</div></article>`}
+function draw(){
+ const L=D.filter(b=>hit(b)).sort((a,b)=>a.r-b.r||b.prioritaire-a.prioritaire),g=$('grp').value,m=new Map;
+ $('n').textContent=L.length+(L.length>1?' bourses affichées':' bourse affichée');
+ L.forEach(b=>{const k=b[g];m.has(k)||m.set(k,[]);m.get(k).push(b)});
+ const o=g==='etat'?ETATS:F[g]?.[1]||[...m.keys()];
+ $('out').innerHTML=o.filter(k=>m.has(k)).map(k=>`<div class="gh"><h3>${esc(k)}</h3><i>${m.get(k).length}</i></div><div class="grid">${m.get(k).map(card).join('')}</div>`).join('')||'<p class="empty">Aucune bourse ne correspond. Retire un filtre ou élargis ta recherche.</p>';
+ document.querySelectorAll('[data-k]').forEach(e=>{const{k,v}=e.dataset;e.setAttribute('aria-pressed',S[k].has(v));e.querySelector('i').textContent=nb(k,v)});
+ document.querySelectorAll('[data-flag]').forEach(e=>e.setAttribute('aria-pressed',S[e.dataset.flag]));
+ const c=[...Array(13).keys()].map(i=>nb('mois',(i+1)%13)),x=Math.max(1,...c);
+ [...$('cal').children].forEach((e,i)=>{e.children[0].textContent=c[i];e.children[1].style.setProperty('--h',c[i]?Math.max(8,c[i]/x*100)+'%':'0');e.setAttribute('aria-pressed',S.mois.has((i+1)%13))});
+ $('ics').hidden=!D.some(b=>fav.has(b.id)&&b.j>=0&&b.date)}
+function ics(L){
+ const t=s=>String(s).replace(/([\\;,])/g,'\\$1').replace(/\n/g,'\\n'),z=d=>d.replace(/-/g,''),st=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
+ const fold=l=>l.match(/.{1,60}/gu).join('\r\n ');
+ const nx=s=>{const d=day(s);d.setDate(d.getDate()+1);return[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('')};
+ const o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Atlas bourses SEIoT//FR'];
+ L.forEach(b=>o.push('BEGIN:VEVENT','UID:'+b.id+'@atlas-seiot','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+z(b.date),'DTEND;VALUE=DATE:'+nx(b.date),'SUMMARY:'+t('Clôture : '+b.nom),'DESCRIPTION:'+t(b.cloture+'. '+b.lien),...[14,3].flatMap(n=>['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+t(b.nom),'TRIGGER:-P'+n+'D','END:VALARM']),'END:VEVENT'));
+ o.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([o.map(fold).join('\r\n')+'\r\n'],{type:'text/calendar'}));a.download='bourses-seiot.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+const chip=(k,v,l)=>`<button data-k="${k}" data-v="${esc(v)}" aria-pressed="false">${esc(l||v)} <i></i></button>`;
+$('dom').innerHTML=DOM.map(d=>chip('domaines',d)).join('');
+$('filters').innerHTML=Object.entries(F).filter(([k])=>k!=='domaines').map(([k,[t,v,l]])=>`<div class="fg"><b>${t}</b><div class="chips">${v.map(x=>chip(k,x,l&&l[x])).join('')}</div></div>`).join('')+'<div class="fg"><b>Sélections</b><div class="chips"><button data-flag="pri" aria-pressed="false">À regarder en priorité</button><button data-flag="fav" aria-pressed="false">★ Mes bourses suivies</button></div></div>';
+$('cal').innerHTML=[...M,'var.'].map((m,i)=>`<button data-m="${(i+1)%13}" aria-pressed="false" aria-label="Clôtures : ${m}"><i></i><u></u>${m}</button>`).join('');
+if(innerWidth<900){$('filters').hidden=true;$('tf').setAttribute('aria-expanded','false')}
+const tog=(s,v)=>s.has(v)?s.delete(v):s.add(v);
+document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-go]');if(!b)return;const d=b.dataset;
+ if(d.k){tog(S[d.k],d.v);draw()}
+ else if(d.flag){S[d.flag]=!S[d.flag];draw()}
+ else if(d.m){tog(S.mois,+d.m);draw()}
+ else if(d.ics)ics(D.filter(x=>x.id===d.ics));
+ else if(d.fav){tog(fav,d.fav);try{localStorage.setItem('atlas-seiot',JSON.stringify([...fav]))}catch(_){}
+  if(S.fav)draw();else{const f=fav.has(d.fav);b.setAttribute('aria-pressed',f);b.textContent=f?'★':'☆';$('ics').hidden=!D.some(x=>fav.has(x.id)&&x.j>=0&&x.date)}}
+ else if(d.go)clear()});
+const clear=()=>{S.q=$('q').value='';S.pri=S.fav=false;S.mois.clear();for(const k in F)S[k].clear();draw()};
+$('q').oninput=e=>{S.q=e.target.value;draw()};$('grp').onchange=draw;$('reset').onclick=clear;
+$('ics').onclick=()=>ics(D.filter(b=>fav.has(b.id)&&b.j>=0&&b.date));
+$('tf').onclick=e=>{const h=$('filters').hidden=!$('filters').hidden;e.currentTarget.setAttribute('aria-expanded',!h)};
+const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+get('data/bourses.json').then(j=>{
+ D=j.bourses.map(prep);
+ const c=(f,t)=>`<span><b>${D.filter(f).length}</b>${t}</span>`;
+ $('facts').innerHTML=c(()=>1,'fiches')+c(b=>b.financement==='Complet','financements complets')+c(b=>b.j!==null&&b.j>=0&&b.j<=30&&b.benin!=='non','clôtures sous 30 jours')+c(b=>b.region==='Afrique','en Afrique');
+ const up=D.filter(b=>b.date&&b.j>=0&&b.benin!=='non').sort((a,b)=>a.r-b.r).slice(0,8),mx=Math.max(14,...up.map(b=>b.j))*1.06;
+ $('chrono').innerHTML=up.map(b=>{const x=b.j/mx*400;return `<a class="tr" data-go="1" href="#f-${esc(b.id)}"><span>${esc(b.nom)}</span><svg viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4H${x}V22H400" fill="none" stroke="#ffb37d" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><b>${b.txt.replace('dans ','')}</b></a>`}).join('');
+ $('maj').textContent='Dernière relecture automatique : '+day(j.maj).toLocaleDateString('fr-FR',{dateStyle:'long'})+'.';draw();
+ const h=location.hash;if(h.startsWith('#f-'))document.getElementById(h.slice(1))?.scrollIntoView();
+}).catch(()=>{$('out').innerHTML='<p class="empty">Impossible de charger les données. Recharge la page.</p>'});
+get('data/actus.json').then(a=>{$('news').innerHTML=a.slice(0,6).map(x=>`<li><a href="${url(x.lien)}" target="_blank" rel="noopener">${esc(x.titre)}</a><small>${esc(x.source)}, ${day(x.date).toLocaleDateString('fr-FR',{dateStyle:'medium'})}</small></li>`).join('')}).catch(()=>{$('nouveaux').hidden=true});
+}
+</script>
+</body></html>
