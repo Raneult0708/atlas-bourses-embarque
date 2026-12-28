@@ -136,7 +136,7 @@ return `<article class="card" id="f-${esc(b.id)}"><div class="when ${b.e===0?'ho
 <div class="tags"><span class="${b.benin==='oui'?'y':b.benin==='non'?'n':'mute'}">${BEN[b.benin]}</span><span class="mute">${CONF[b.confiance]}${b.verifie_le?', vue le '+day(b.verifie_le).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</span></div>
 ${b.signal?`<p class="sig">La page mentionne aussi le ${day(b.signal).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})} : à vérifier.</p>`:''}
 <details><summary>Conseil, pièces et anglais</summary><dl>${[['Conseil',b.note],['Ouverture',b.ouverture],['Anglais',b.anglais],['Pièces',b.pieces],['Domaines',b.domaines.join(', ')]].filter(x=>x[1]).map(x=>`<dt>${x[0]}</dt><dd>${esc(x[1])}</dd>`).join('')}${b.lien_ok===false?'<dt>Lien</dt><dd>Page non vérifiable automatiquement.</dd>':''}</dl></details></div>
-<div class="foot"><a class="btn go" href="${url(b.lien)}" target="_blank" rel="noopener">Site officiel</a>${b.j>=0&&b.date?`<button data-ics="${esc(b.id)}">Agenda</button>`:''}</div></article>`}
+<div class="foot"><a class="btn go" href="${url(b.lien)}" target="_blank" rel="noopener">Site officiel</a><button data-copy="${esc(b.id)}">Copier</button>${b.j>=0&&b.date?`<button data-ics="${esc(b.id)}">Agenda</button>`:''}</div></article>`}
 function draw(){
  const L=D.filter(b=>hit(b)).sort((a,b)=>a.r-b.r||b.prioritaire-a.prioritaire),g=$('grp').value,m=new Map;
  $('n').textContent=L.length+(L.length>1?' bourses affichées':' bourse affichée');
@@ -165,6 +165,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-go
  if(d.k){tog(S[d.k],d.v);draw()}
  else if(d.flag){S[d.flag]=!S[d.flag];draw()}
  else if(d.m){tog(S.mois,+d.m);draw()}
+ else if(d.copy){const x=D.find(x=>x.id===d.copy),t=[['Bourse',x.nom],['Formations',x.programmes.join(', ')],['Pays',x.pays],['Date',x.date||'à confirmer'],['Clôture',x.cloture],['Financement',x.financement+', '+x.montant],['Anglais',x.anglais],['Lien',x.lien]].map(y=>y.join(' : ')).join('\n');
+  Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>b.textContent='Copié',()=>b.textContent='Copie refusée').then(()=>setTimeout(()=>b.textContent='Copier',2000))}
  else if(d.ics)ics(D.filter(x=>x.id===d.ics));
  else if(d.fav){tog(fav,d.fav);try{localStorage.setItem('atlas-seiot',JSON.stringify([...fav]))}catch(_){}
   if(S.fav)draw();else{const f=fav.has(d.fav);b.setAttribute('aria-pressed',f);b.textContent=f?'★':'☆';$('ics').hidden=!D.some(x=>fav.has(x.id)&&x.j>=0&&x.date)}}
