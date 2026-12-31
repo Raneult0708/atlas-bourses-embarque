@@ -1,7 +1,7 @@
 {
  "pages": {
   "eu4m-genie-mecatronique": {
-   "echecs": 4,
+   "echecs": 5,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "ssi-integration-de-puces-et-systemes-intelligents": {
@@ -53,7 +53,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "emimep-electronique-micro-ondes-et-photonique": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "ipsrs-photonique-pour-la-securite": {
@@ -77,11 +77,11 @@
    "hash": "dc1e8f1246d251ae7f9531a0f2044d515054bf8c"
   },
   "ipcvai-traitement-dimage-et-vision": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "meta-4-0-industrie-4-0": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "quanteem-technologies-quantiques": {
@@ -193,7 +193,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourses-daad-epos-et-etudes": {
-   "echecs": 2,
+   "echecs": 3,
    "hash": "2f2a8086210b752ee5af8a72f5a839b68bcff148"
   },
   "fondation-heinrich-boll": {
@@ -201,7 +201,7 @@
    "hash": "9bb616abaab397a42ae923f862a1e733f450d759"
   },
   "stipendium-hungaricum": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "bourses-master-mind-flandre": {
@@ -209,7 +209,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourses-ares-belgique-francophone": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "turkiye-burslar": {
@@ -221,7 +221,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourse-nationale-slovaque-nsp": {
-   "echecs": 4,
+   "echecs": 5,
    "hash": "4d2b99c1972b59a9ec8a54296a835b53105bb8cb"
   },
   "bourses-de-luniversite-de-tartu": {
@@ -237,7 +237,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "chevening": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "cmu-africa-ms-ece": {
@@ -269,7 +269,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourse-uemoa": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "bourses-de-cooperation-marocaine-amci": {
@@ -309,7 +309,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "kaist-bourse-internationale": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "kau-bourse-king-abdulaziz": {
@@ -325,7 +325,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "mbzuai-master-en-robotique": {
-   "echecs": 5,
+   "echecs": 6,
    "hash": ""
   },
   "bourses-taiwanicdf": {
