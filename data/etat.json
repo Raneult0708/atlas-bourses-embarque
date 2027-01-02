@@ -1,11 +1,11 @@
 {
  "pages": {
   "eu4m-genie-mecatronique": {
-   "echecs": 6,
+   "echecs": 0,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "ssi-integration-de-puces-et-systemes-intelligents": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "eminent-nanosystemes-embarques-intelligents": {
@@ -41,7 +41,7 @@
    "hash": "c78280cdf6808a150525d6244d6a394f9cecc6e1"
   },
   "densys-2-0-systemes-energetiques-decentralises": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "4443d787d04970235252f9138474c197c3c71412"
   },
   "emai-intelligence-artificielle": {
@@ -53,7 +53,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "emimep-electronique-micro-ondes-et-photonique": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "ipsrs-photonique-pour-la-securite": {
@@ -77,15 +77,15 @@
    "hash": "dc1e8f1246d251ae7f9531a0f2044d515054bf8c"
   },
   "ipcvai-traitement-dimage-et-vision": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "meta-4-0-industrie-4-0": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "quanteem-technologies-quantiques": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "a2ce06252dee22fdeacd49379f435d58bf5caefc"
   },
   "mir-robotique-marine": {
@@ -125,7 +125,7 @@
    "hash": "e40ceca1e8cd4f97e38fc127050f71287c8232a2"
   },
   "smarts-up-bourses-de-mobilite-entrante": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "fd731e3aad38ac6b951fa0b9e95daad5ebf7600e"
   },
   "bourses-du-gouvernement-francais-au-benin": {
@@ -181,7 +181,7 @@
    "hash": "7eeaafcc62b6841c079a4552d45e9c9e1562a349"
   },
   "politecnico-di-torino-bourses-internationales": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "universite-de-padoue-bourse-dexcellence": {
@@ -189,11 +189,11 @@
    "hash": "777c407ceb3c3d4b23d929fc34fad9eddb814463"
   },
   "bourses-du-gouvernement-italien-maeci": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourses-daad-epos-et-etudes": {
-   "echecs": 4,
+   "echecs": 5,
    "hash": "2f2a8086210b752ee5af8a72f5a839b68bcff148"
   },
   "fondation-heinrich-boll": {
@@ -201,15 +201,15 @@
    "hash": "9bb616abaab397a42ae923f862a1e733f450d759"
   },
   "stipendium-hungaricum": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "bourses-master-mind-flandre": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourses-ares-belgique-francophone": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "turkiye-burslar": {
@@ -221,7 +221,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourse-nationale-slovaque-nsp": {
-   "echecs": 6,
+   "echecs": 0,
    "hash": "4d2b99c1972b59a9ec8a54296a835b53105bb8cb"
   },
   "bourses-de-luniversite-de-tartu": {
@@ -237,7 +237,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "chevening": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "cmu-africa-ms-ece": {
@@ -269,7 +269,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "bourse-uemoa": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "bourses-de-cooperation-marocaine-amci": {
@@ -282,7 +282,7 @@
   },
   "kaust-fellowship": {
    "echecs": 0,
-   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   "hash": "a1dae83898c93f1942ed53dfbdeea0f9153782ed"
   },
   "bourse-chinoise-contingent-du-benin": {
    "echecs": 0,
@@ -305,11 +305,11 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "global-korea-scholarship-gks-master": {
-   "echecs": 0,
+   "echecs": 1,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "kaist-bourse-internationale": {
-   "echecs": 2,
+   "echecs": 0,
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "kau-bourse-king-abdulaziz": {
@@ -325,7 +325,7 @@
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   },
   "mbzuai-master-en-robotique": {
-   "echecs": 7,
+   "echecs": 8,
    "hash": ""
   },
   "bourses-taiwanicdf": {
