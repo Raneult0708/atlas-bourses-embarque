@@ -14,6 +14,7 @@ import html
 import json
 import os
 import re
+import ssl
 import sys
 import unicodedata
 import urllib.request
@@ -46,13 +47,18 @@ CLOTURE = re.compile(r"deadline|closing|closes?\b|until|apply by|submi|date limi
 PAS_CLOTURE = re.compile(r"updated|modified|published|modifie|results?|decisions?|semester starts|news", re.I)
 
 
+# Certains sites universitaires ont un vieux serveur TLS. Le certificat reste vérifié.
+TLS = ssl.create_default_context()
+TLS.options |= ssl.OP_LEGACY_SERVER_CONNECT
+
+
 def sans_accents(s):
     return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode()
 
 
 def telecharger(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.urlopen(req, timeout=20, context=TLS) as r:
         return r.read(3_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
 
 
