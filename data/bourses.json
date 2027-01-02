@@ -395,7 +395,7 @@
    "mois": 1,
    "cloture": "27 janvier 2027, 18 h (Paris)",
    "confiance": "officiel",
-   "verifie_le": "2027-01-01",
+   "verifie_le": "2027-01-02",
    "benin": "oui",
    "anglais": "Niveau B2 à C1 selon le consortium",
    "pieces": "Diplôme ou relevés de licence, CV, lettre de motivation, 2 recommandations, preuve d’anglais, passeport, justificatif de résidence",
@@ -1830,7 +1830,7 @@
    "source_dates": "https://www.daad.de/en/",
    "prioritaire": false,
    "origine": "selection",
-   "lien_ok": false,
+   "lien_ok": true,
    "signal": null
   },
   {
